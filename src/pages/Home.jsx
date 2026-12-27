@@ -313,13 +313,53 @@ export default function Home() {
         </div>
       </section>
 
+      {/* STATISTICS */}
+      <section className="py-14 sm:py-20 bg-black border-b border-zinc-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="grid grid-cols-2 lg:grid-cols-4">
+            <div className="text-center py-6 px-3 border-r border-b lg:border-b-0 border-zinc-800">
+              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
+                <CountUp value={1000} suffix="+" />
+              </h4>
+              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
+                MEMBERS
+              </p>
+            </div>
+            <div className="text-center py-6 px-3 border-b lg:border-b-0 lg:border-r border-zinc-800">
+              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
+                <CountUp value={98} suffix="%" />
+              </h4>
+              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
+                MEMBER RETENTION
+              </p>
+            </div>
+            <div className="text-center py-6 px-3 border-r border-zinc-800">
+              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
+                <CountUp value={350} suffix="+" />
+              </h4>
+              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
+                DAILY CHECK-INS
+              </p>
+            </div>
+            <div className="text-center py-6 px-3">
+              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
+                <CountUp value={4} suffix="+" />
+              </h4>
+              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
+                GYM PARTNERS
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* WICKY AI SECTION */}
       <section className="py-16 sm:py-24 md:py-32 border-b border-zinc-900 bg-black overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <SectionHeading
             badge="03 / AI INTELLIGENCE"
             title="MEET WICKY AI"
-            subtitle="Your intelligent fitness and operations assistant built into FITGENCORE—turning live gym data into clear insights, retention alerts, and smarter coaching."
+            subtitle="Your intelligent fitness and operations assistant built into FITGENCORE, turning live gym data into clear insights, retention alerts, and smarter coaching."
             align="center"
             className="mx-auto mb-12 sm:mb-16 md:mb-20"
           />
@@ -337,7 +377,7 @@ export default function Home() {
                 </h3>
 
                 <p className="font-sans text-sm sm:text-base text-zinc-400 leading-relaxed max-w-xl">
-                  WICKY AI works right inside FITGENCORE—analyzing attendance
+                  WICKY AI works right inside FITGENCORE, analyzing attendance
                   trends, flagging upcoming renewal risks early, summarizing
                   daily revenue, and helping trainers craft personalized workout
                   and nutrition guidance in seconds.
@@ -420,46 +460,6 @@ export default function Home() {
                   </Button>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* STATISTICS */}
-      <section className="py-14 sm:py-20 bg-black border-b border-zinc-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-2 lg:grid-cols-4">
-            <div className="text-center py-6 px-3 border-r border-b lg:border-b-0 border-zinc-800">
-              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
-                <CountUp value={1000} suffix="+" />
-              </h4>
-              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
-                MEMBERS
-              </p>
-            </div>
-            <div className="text-center py-6 px-3 border-b lg:border-b-0 lg:border-r border-zinc-800">
-              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
-                <CountUp value={98} suffix="%" />
-              </h4>
-              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
-                MEMBER RETENTION
-              </p>
-            </div>
-            <div className="text-center py-6 px-3 border-r border-zinc-800">
-              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
-                <CountUp value={350} suffix="+" />
-              </h4>
-              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
-                DAILY CHECK-INS
-              </p>
-            </div>
-            <div className="text-center py-6 px-3">
-              <h4 className="font-display font-black text-[clamp(2rem,1.3rem+2.8vw,3.75rem)] leading-none text-white mb-2">
-                <CountUp value={4} suffix="+" />
-              </h4>
-              <p className="font-display text-[10px] text-zinc-400 tracking-widest uppercase">
-                GYM PARTNERS
-              </p>
             </div>
           </div>
         </div>
