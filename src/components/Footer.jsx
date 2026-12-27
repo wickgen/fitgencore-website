@@ -36,16 +36,22 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 sm:mb-16">
           {/* Brand Info */}
           <div className="flex flex-col gap-6">
-            <div className="flex flex-col gap-2">
-              <a href="/" className="inline-block">
+            <div className="flex flex-col gap-4">
+              <Link
+                to="/"
+                onClick={() => window.scrollTo({ top: 0, left: 0, behavior: "instant" })}
+                className="inline-flex items-center w-fit"
+              >
                 <img
-                  src="/fitgencoree.webp"
+                  src="/fitgencore-navbar-logo.webp"
                   alt="FITGENCORE Logo"
-                  className="h-16 w-auto object-contain brightness-0 invert text-left"
+                  width="800"
+                  height="135"
+                  className="h-7 sm:h-8 w-auto object-contain select-none"
                   loading="lazy"
                   decoding="async"
                 />
-              </a>
+              </Link>
               <p className="text-sm text-zinc-400 leading-relaxed max-w-xs">
                 Built to shape the next generation of fitness by connecting 
                 people, professionals, and businesses through innovation and technology.
