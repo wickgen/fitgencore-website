@@ -170,7 +170,7 @@ export default function Features() {
   return (
     <div className="bg-black text-white relative">
       <SEO
-        title="Fitgencore Management System | Features & Capabilities"
+        title="FITGENCORE Management System | Features & Capabilities"
         description="Explore the FITGENCORE Management System: centralized membership management, QR access control via the FITGENCORE App and QR Scanner Device, automated billing, workouts, diet plans, and AI analytics."
         keywords="fitgencore management system, gym management software, qr gym attendance, fitness club software, gym CRM, automated billing, workout management software"
         canonical="/features"

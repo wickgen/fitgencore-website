@@ -88,9 +88,9 @@ export default function Home() {
   return (
     <div className="bg-black text-white relative">
       <SEO
-        title="Fitgencore"
-        description="Fitgencore is the all-in-one SaaS gym management platform. Automate memberships, QR attendance check-ins, billing, workouts, diet plans, and trainer operations."
-        keywords="gym management software, gym software, qr gym attendance, fitness club management, gym billing system, workout planner, fitness saas"
+        title="FITGENCORE"
+        description="FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences. Built to empower people, professionals, and businesses to go further."
+        keywords="FITGENCORE, next generation fitness, fitness ecosystem, gym management system, qr gym attendance, workout planner"
         canonical="/"
       />
       {/* HERO SECTION */}
@@ -100,7 +100,7 @@ export default function Home() {
           <div className="absolute inset-x-0 bottom-0 h-[44dvh] sm:h-[56dvh] md:h-[68dvh] lg:h-[70dvh] max-h-[640px] 2xl:max-h-[720px]">
             <img
               src="/hero-home.webp"
-              alt="FitgenCore Athlete Ready to Dominate"
+              alt="FITGENCORE Athlete Ready to Dominate"
               width="2000"
               height="666"
               fetchPriority="high"
@@ -277,7 +277,7 @@ export default function Home() {
 
               <img
                 src="/FITGENCORE Analytics Dashboard Laptop Mockup.webp"
-                alt="FitgenCore Analytics Dashboard Laptop Mockup"
+                alt="FITGENCORE Analytics Dashboard Laptop Mockup"
                 width="1536"
                 height="926"
                 loading="lazy"

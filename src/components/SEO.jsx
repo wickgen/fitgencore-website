@@ -6,7 +6,7 @@ export default function SEO({
   description,
   keywords,
   canonical,
-  ogImage = "https://fitgencore.com/og-image.png",
+  ogImage = "https://fitgencore.com/og-image.png?v=2",
   schema,
 }) {
   const location = useLocation();
@@ -14,8 +14,8 @@ export default function SEO({
   useEffect(() => {
     // 1. Dynamic Title
     const formattedTitle = title
-      ? (title.toLowerCase().includes("fitgencore") ? title : `${title} | Fitgencore`)
-      : "Fitgencore";
+      ? (title.toLowerCase().includes("fitgencore") ? title : `${title} | FITGENCORE`)
+      : "FITGENCORE";
     document.title = formattedTitle;
 
     // Helper to set or create meta tag
