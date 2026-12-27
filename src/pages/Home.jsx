@@ -440,24 +440,14 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                  <div>
-                    <h4 className="text-xs font-bold text-white uppercase tracking-wider">
-                      Built Into Your Workflow
-                    </h4>
-                    <p className="text-xs text-zinc-400 mt-0.5">
-                      Always-on intelligence synced across your dashboard,
-                      trainers, and member activity.
-                    </p>
-                  </div>
-                  <Button
-                    to="/features"
-                    variant="outline"
-                    className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-5 sm:!py-2.5 !text-[10px] sm:!text-xs font-bold uppercase tracking-wider shrink-0"
-                  >
-                    Explore Wicky
-                    <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Button>
+                <div>
+                  <h4 className="text-xs font-bold text-white uppercase tracking-wider">
+                    Built Into Your Workflow
+                  </h4>
+                  <p className="text-xs text-zinc-400 mt-0.5">
+                    Always-on intelligence synced across your dashboard,
+                    trainers, and member activity.
+                  </p>
                 </div>
               </div>
             </div>
