@@ -319,7 +319,7 @@ export default function Features() {
       </section>
 
       {/* 02 / CONNECTED QR ACCESS — CARD-FREE OPEN EDITORIAL SECTION */}
-      <section className="py-16 sm:py-24 md:py-32 border-b border-zinc-900 bg-black">
+      <section className="py-16 sm:py-24 md:py-32 border-b border-zinc-900 bg-black overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <SectionHeading
             badge="02 / SMART QR INTEGRATION"
@@ -329,23 +329,30 @@ export default function Features() {
             className="mx-auto mb-12 sm:mb-16 md:mb-20"
           />
 
-          <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-            {/* Left Image */}
-            <div className="lg:col-span-5 relative rounded-[24px] sm:rounded-[28px] overflow-hidden bg-black aspect-[4/5] max-h-[440px] sm:max-h-[520px] max-w-md mx-auto lg:max-w-none w-full">
+          <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Showcase: Transparent FITGENCORE App + QR Scanner Device */}
+            <div className="lg:col-span-6 relative flex items-center justify-center max-w-xl mx-auto lg:max-w-none w-full">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-x-6 -inset-y-4 sm:-inset-x-10 sm:-inset-y-6 z-0 flex items-center justify-center"
+              >
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[92%] h-[78%] rounded-full bg-gradient-to-r from-blue-600/45 via-violet-500/40 to-fuchsia-500/40 blur-[65px] sm:blur-[85px] md:blur-[105px]" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[78%] h-[70%] rounded-[44px] bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.28)_0%,rgba(56,189,248,0.26)_45%,rgba(168,85,247,0.18)_72%,transparent_100%)] blur-[36px] sm:blur-[52px]" />
+              </div>
+
               <img
                 src="/qr-gym-access.webp"
-                alt="Member scanning FITGENCORE App QR pass on FITGENCORE QR Scanner Device"
-                width="864"
-                height="1152"
+                alt="FITGENCORE App Member QR Pass and FITGENCORE QR Scanner Device"
+                width="1536"
+                height="1024"
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover object-center select-none pointer-events-none"
+                className="relative z-10 w-full h-auto max-h-[340px] sm:max-h-[430px] lg:max-h-[480px] object-contain brightness-[1.04] contrast-[1.03] drop-shadow-[0_0_24px_rgba(255,255,255,0.14)] select-none pointer-events-none"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
             </div>
 
             {/* Right Open 3-Step Flow (No Enclosing Cards) */}
-            <div className="lg:col-span-7 flex flex-col">
+            <div className="lg:col-span-6 flex flex-col">
               <div className="divide-y divide-zinc-900 border-y border-zinc-900">
                 {qrFlowSteps.map((item) => {
                   const Icon = item.icon;
