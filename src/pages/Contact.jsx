@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { useSearchParams } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence } from "framer-motion";
 import {
   Phone,
   Mail,
@@ -18,6 +18,7 @@ import SEO from "../components/SEO";
 export default function Contact() {
   const [searchParams] = useSearchParams();
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   const {
     register,
@@ -69,6 +70,7 @@ export default function Contact() {
   }, [searchParams, setValue]);
 
   const onSubmit = async (data) => {
+    setSubmitError("");
     try {
       const response = await fetch(
         "https://formsubmit.co/ajax/fitgencore@gmail.com",
@@ -88,15 +90,14 @@ export default function Contact() {
           }),
         },
       );
-      if (response.ok) {
-        setIsSubmitted(true);
-      } else {
+      if (!response.ok) {
         throw new Error("Form submission failed");
       }
-    } catch (err) {
-      console.error(err);
-      // Fallback: still show submission screen so user has a smooth experience
       setIsSubmitted(true);
+    } catch {
+      setSubmitError(
+        "We couldn't deliver your message right now. Please try again or reach us directly at fitgencore@gmail.com or +94 777 344 299.",
+      );
     }
   };
 
@@ -189,7 +190,7 @@ export default function Contact() {
             {/* LEFT COLUMN: CARD-FREE EDITORIAL CONTACT INFO */}
             <div className="lg:col-span-5 flex flex-col">
               <div className="mb-8">
-                <span className="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-zinc-500 block mb-2">
+                <span className="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-zinc-400 block mb-2">
                   Operations HQ
                 </span>
                 <h2 className="font-display font-bold text-2xl sm:text-3xl uppercase tracking-tight text-white mb-3">
@@ -213,7 +214,7 @@ export default function Contact() {
                     >
                       <Icon className="w-5 h-5 text-white shrink-0 mt-0.5" />
                       <div className="min-w-0">
-                        <span className="font-display font-semibold text-[10px] uppercase tracking-[0.2em] text-zinc-500 block">
+                        <span className="font-display font-semibold text-[10px] uppercase tracking-[0.2em] text-zinc-400 block">
                           {item.title}
                         </span>
                         <p className="font-display font-bold text-base text-white mt-1">
@@ -240,19 +241,19 @@ export default function Contact() {
               {/* Office Hours & Social Links */}
               <div className="grid grid-cols-1 min-[380px]:grid-cols-2 gap-6 sm:gap-8 pt-8">
                 <div>
-                  <h3 className="font-display text-[10px] font-semibold text-zinc-500 uppercase tracking-[0.2em] mb-3">
+                  <h3 className="font-display text-[10px] font-semibold text-zinc-400 uppercase tracking-[0.2em] mb-3">
                     Office Hours
                   </h3>
                   <p className="font-sans text-xs text-zinc-300 leading-relaxed">
                     Monday – Friday <br />
                     9:00 AM – 5:00 PM IST <br />
-                    <span className="text-zinc-500">
+                    <span className="text-zinc-400">
                       Weekend responses may vary.
                     </span>
                   </p>
                 </div>
                 <div>
-                  <h3 className="font-display text-[10px] font-semibold text-zinc-500 uppercase tracking-[0.2em] mb-3">
+                  <h3 className="font-display text-[10px] font-semibold text-zinc-400 uppercase tracking-[0.2em] mb-3">
                     Connect Online
                   </h3>
                   <div className="flex gap-3">
@@ -283,7 +284,7 @@ export default function Contact() {
             >
               <AnimatePresence mode="wait">
                 {!isSubmitted ? (
-                  <motion.form
+                  <m.form
                     key="contact-form"
                     onSubmit={handleSubmit(onSubmit)}
                     initial={{ opacity: 0 }}
@@ -484,6 +485,16 @@ export default function Contact() {
                       />
                     </div>
 
+                    {submitError && (
+                      <div
+                        role="alert"
+                        className="flex items-start gap-2.5 rounded-2xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-xs text-red-200 leading-relaxed"
+                      >
+                        <AlertCircle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                        <span>{submitError}</span>
+                      </div>
+                    )}
+
                     <Button
                       type="submit"
                       variant="primary"
@@ -495,9 +506,9 @@ export default function Contact() {
                         <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                       )}
                     </Button>
-                  </motion.form>
+                  </m.form>
                 ) : (
-                  <motion.div
+                  <m.div
                     key="success-message"
                     initial={{ opacity: 0, scale: 0.97 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -521,7 +532,7 @@ export default function Contact() {
                     >
                       Submit Another Inquiry
                     </Button>
-                  </motion.div>
+                  </m.div>
                 )}
               </AnimatePresence>
             </div>

@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ArrowUpRight, ChevronDown } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence } from "framer-motion";
 import Button from "./Button";
 import { Instagram, Facebook, Tiktok } from "./SocialIcons";
 
@@ -63,30 +63,40 @@ export default function Navbar() {
 
   useEffect(() => {
     // Only detect country if the user hasn't manually set it yet
-    if (!localStorage.getItem("fitgencore_country")) {
-      fetch("https://ipapi.co/json/")
-        .then((res) => res.json())
-        .then((data) => {
-          const detectedCode = data.country_code;
-          if (detectedCode === "LK") {
-            setSelectedCountry("LK");
-            localStorage.setItem("fitgencore_country", "LK");
-            window.dispatchEvent(new Event("fitgencore_country_change"));
-          } else {
-            // Any other country defaults to US
-            setSelectedCountry("US");
-            localStorage.setItem("fitgencore_country", "US");
-            window.dispatchEvent(new Event("fitgencore_country_change"));
-          }
-        })
-        .catch((err) => {
-          console.error("IP Geolocation detection failed:", err);
-          // Fallback default is US
-          setSelectedCountry("US");
-          localStorage.setItem("fitgencore_country", "US");
-          window.dispatchEvent(new Event("fitgencore_country_change"));
-        });
-    }
+    if (localStorage.getItem("fitgencore_country")) return;
+
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    const tzFallback = tz === "Asia/Colombo" ? "LK" : "US";
+
+    const applyCountry = (code) => {
+      setSelectedCountry(code);
+      localStorage.setItem("fitgencore_country", code);
+      window.dispatchEvent(new Event("fitgencore_country_change"));
+    };
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 3500);
+
+    fetch("https://ipapi.co/json/", { signal: controller.signal })
+      .then((res) => {
+        if (!res.ok) throw new Error("Geolocation unavailable");
+        return res.json();
+      })
+      .then((data) => {
+        applyCountry(data?.country_code === "LK" ? "LK" : "US");
+      })
+      .catch(() => {
+        // Reliable offline/rate-limit fallback using device timezone
+        applyCountry(tzFallback);
+      })
+      .finally(() => {
+        clearTimeout(timeoutId);
+      });
+
+    return () => {
+      clearTimeout(timeoutId);
+      controller.abort();
+    };
   }, []);
 
   useEffect(() => {
@@ -184,7 +194,7 @@ export default function Navbar() {
       {/* Full-screen frosted backdrop overlay when hovering Services (desktop) */}
       <AnimatePresence>
         {showServicesDropdown && (
-          <motion.div
+          <m.div
             aria-hidden="true"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -200,7 +210,7 @@ export default function Navbar() {
       {/* Full-screen frosted backdrop overlay when opening mobile menu */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
+          <m.div
             aria-hidden="true"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -279,7 +289,7 @@ export default function Navbar() {
               }`}
             />
             {isServicesActive ? (
-              <motion.span
+              <m.span
                 initial={{ scaleX: 0, opacity: 0 }}
                 animate={{ scaleX: 1, opacity: 1 }}
                 className="absolute bottom-0 left-1/2 -translate-x-1/2 w-4 h-0.5 bg-white rounded-full origin-center"
@@ -306,7 +316,7 @@ export default function Navbar() {
               >
                 {link.name}
                 {isActive ? (
-                  <motion.span
+                  <m.span
                     initial={{ scaleX: 0, opacity: 0 }}
                     animate={{ scaleX: 1, opacity: 1 }}
                     className="absolute bottom-0 left-1/2 -translate-x-1/2 w-4 h-0.5 bg-white rounded-full origin-center"
@@ -343,7 +353,7 @@ export default function Navbar() {
             </button>
             <AnimatePresence>
               {showDropdown && (
-                <motion.div
+                <m.div
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 10 }}
@@ -361,7 +371,7 @@ export default function Navbar() {
                       <span>{country.name}</span>
                     </button>
                   ))}
-                </motion.div>
+                </m.div>
               )}
             </AnimatePresence>
           </div>
@@ -398,7 +408,7 @@ export default function Navbar() {
       {/* Full-width transparent Services flyout over blurred backdrop */}
       <AnimatePresence>
         {showServicesDropdown && (
-          <motion.div
+          <m.div
             id="services-mega-flyout"
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -456,14 +466,14 @@ export default function Navbar() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
 
       {/* Mobile Navigation Menu (floats directly over full-screen frosted backdrop) */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -6 }}
@@ -492,7 +502,7 @@ export default function Navbar() {
 
                 <AnimatePresence>
                   {mobileServicesOpen && (
-                    <motion.div
+                    <m.div
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
                       exit={{ opacity: 0, height: 0 }}
@@ -519,7 +529,7 @@ export default function Navbar() {
                           </Link>
                         );
                       })}
-                    </motion.div>
+                    </m.div>
                   )}
                 </AnimatePresence>
               </div>
@@ -572,7 +582,7 @@ export default function Navbar() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
       </header>

@@ -123,22 +123,22 @@ export default function About() {
           </p>
 
           {/* Apple-style Curved Pill CTAs */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 w-full sm:w-auto mb-12 sm:mb-16">
+          <div className="flex flex-row flex-wrap items-center justify-center gap-2.5 sm:gap-4 w-full sm:w-auto mb-10 sm:mb-16">
             <Button
               to="/features"
               variant="primary"
-              className="group w-full sm:w-auto px-7 sm:px-8 py-3.5 !bg-white !text-black hover:!bg-zinc-200"
+              className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-8 sm:!py-3.5 !text-[10px] sm:!text-xs !bg-white !text-black hover:!bg-zinc-200"
             >
               Explore Platform
-              <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
             <Button
               to="/contact"
               variant="outline"
-              className="group w-full sm:w-auto px-7 sm:px-8 py-3.5"
+              className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-8 sm:!py-3.5 !text-[10px] sm:!text-xs"
             >
               Contact Us
-              <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
           </div>
 
@@ -245,7 +245,7 @@ export default function About() {
                 >
                   <div className="flex items-center justify-between">
                     <Icon className="w-5 h-5 text-white shrink-0" />
-                    <span className="font-mono text-[11px] text-zinc-500">
+                    <span className="font-mono text-[11px] text-zinc-400">
                       {num}
                     </span>
                   </div>
@@ -278,7 +278,7 @@ export default function About() {
               />
 
               <div className="mt-8 pt-6 border-t border-zinc-900 flex items-center gap-3">
-                <span className="font-display text-[10px] uppercase tracking-[0.2em] text-zinc-500">
+                <span className="font-display text-[10px] uppercase tracking-[0.2em] text-zinc-400">
                   Powered by
                 </span>
                 <a
@@ -310,7 +310,7 @@ export default function About() {
                     key={item.title}
                     className="group py-7 sm:py-8 flex items-start gap-4 sm:gap-6"
                   >
-                    <span className="font-mono text-xs text-zinc-500 pt-1 shrink-0">
+                    <span className="font-mono text-xs text-zinc-400 pt-1 shrink-0">
                       {num}
                     </span>
                     <div>

@@ -18,6 +18,7 @@ export default function TermsOfService() {
           title="TERMS OF SERVICE"
           subtitle="Effective Date: October 20, 2026"
           align="left"
+          as="h1"
           className="mb-12"
         />
 
@@ -654,7 +655,7 @@ export default function TermsOfService() {
             <p className="mb-4">
               For questions regarding these Terms of Service, please contact:
             </p>
-            <div className="bg-zinc-950 border border-zinc-800 p-6 space-y-2">
+            <div className="rounded-2xl border border-white/[0.12] bg-gradient-to-b from-zinc-900/80 via-zinc-950/95 to-black p-6 space-y-2 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)]">
               <p className="font-bold text-white">Wickgen (Private) Limited</p>
               <p className="font-bold text-white">FITGENCORE</p>
               <p>

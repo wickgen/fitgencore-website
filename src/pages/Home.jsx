@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Link } from "react-router-dom";
 import {
   Users,
@@ -117,7 +117,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
             {/* Massive Display Title & Details (Positioned closer to the athlete) */}
             <div className="lg:col-span-8 xl:col-span-8 lg:pl-14 xl:pl-28 2xl:pl-36 flex flex-col text-left">
-              <motion.h1
+              <m.h1
                 variants={containerVariants}
                 initial="hidden"
                 animate="visible"
@@ -134,18 +134,18 @@ export default function Home() {
                       }`}
                     >
                       {word.split("").map((char, charIndex) => (
-                        <motion.span
+                        <m.span
                           key={charIndex}
                           variants={letterVariants}
                           className="inline-block"
                         >
                           {char}
-                        </motion.span>
+                        </m.span>
                       ))}
                     </div>
                   ))}
                 </div>
-              </motion.h1>
+              </m.h1>
 
               <p className="font-sans text-sm sm:text-base text-zinc-300 leading-relaxed max-w-xl mb-6">
                 FITGENCORE is shaping the next generation of fitness through

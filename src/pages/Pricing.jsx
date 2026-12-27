@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence } from "framer-motion";
 import { Check, Plus, QrCode, ArrowRight } from "lucide-react";
 import SectionHeading from "../components/SectionHeading";
 import Button from "../components/Button";
@@ -366,7 +366,7 @@ export default function Pricing() {
               <h3 className="font-display font-bold text-xs uppercase tracking-widest text-white">
                 Need More User Accounts?
               </h3>
-              <p className="font-sans text-xs text-zinc-500 mt-1">
+              <p className="font-sans text-xs text-zinc-400 mt-1">
                 Billed separately and added to your active monthly subscription.
               </p>
             </div>
@@ -615,7 +615,7 @@ export default function Pricing() {
                   <span className="font-sans text-xs text-zinc-300 mt-1.5 block">
                     3 easy interest-free installments
                   </span>
-                  <span className="font-sans text-[11px] text-zinc-500 mt-1 block">
+                  <span className="font-sans text-[11px] text-zinc-400 mt-1 block">
                     Valid for software integration
                   </span>
                 </div>
@@ -671,7 +671,7 @@ export default function Pricing() {
 
                   <AnimatePresence initial={false}>
                     {isOpen && (
-                      <motion.div
+                      <m.div
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
@@ -684,7 +684,7 @@ export default function Pricing() {
                         <div className="pb-6 sm:pb-7 pr-8 sm:pr-12 font-sans text-sm text-zinc-400 leading-relaxed">
                           {faq.a}
                         </div>
-                      </motion.div>
+                      </m.div>
                     )}
                   </AnimatePresence>
                 </div>

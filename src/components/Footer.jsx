@@ -24,7 +24,8 @@ export default function Footer() {
   ];
 
   const companyLinks = [
-    { name: "Features", path: "/features" },
+    { name: "Management System", path: "/features" },
+    { name: "Mobile App", path: "/app-coming-soon" },
     { name: "About Us", path: "/about" },
     { name: "Pricing", path: "/pricing" },
     { name: "Contact Us", path: "/contact" },
@@ -169,7 +170,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+        <div className="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-400">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6">
             <p>© {currentYear} FITGENCORE. All rights reserved.</p>
             <div className="flex gap-4">
@@ -182,7 +183,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex items-center gap-1.5">
-            <span className="text-xs text-zinc-500 font-sans tracking-wide select-none leading-none">
+            <span className="text-xs text-zinc-400 font-sans tracking-wide select-none leading-none">
               Powered by
             </span>
             <a
@@ -195,7 +196,9 @@ export default function Footer() {
               <img
                 src="/wickgen_clean.webp"
                 alt="Wickgen"
-                className="h-2 w-auto object-contain brightness-0 invert opacity-50 hover:opacity-100 transition-opacity select-none"
+                width="558"
+                height="62"
+                className="h-2 w-auto object-contain brightness-0 invert opacity-65 hover:opacity-100 transition-opacity select-none"
                 loading="lazy"
                 decoding="async"
               />

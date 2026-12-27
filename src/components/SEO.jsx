@@ -6,7 +6,7 @@ export default function SEO({
   description,
   keywords,
   canonical,
-  ogImage = "https://fitgencore.com/favicon.png",
+  ogImage = "https://fitgencore.com/og-image.png",
   schema,
 }) {
   const location = useLocation();

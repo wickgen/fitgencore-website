@@ -14,7 +14,7 @@ import {
   Cloud,
   Sparkles,
 } from "lucide-react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Button from "../components/Button";
 import SectionHeading from "../components/SectionHeading";
 import CTASection from "../components/CTASection";
@@ -279,7 +279,7 @@ export default function Features() {
               >
                 {/* Left Column: Category Intro */}
                 <div className="lg:col-span-4 lg:sticky lg:top-28">
-                  <span className="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-zinc-500 block mb-2.5">
+                  <span className="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-zinc-400 block mb-2.5">
                     {group.label}
                   </span>
                   <h3 className="font-display font-bold text-xl sm:text-2xl uppercase tracking-tight text-white mb-3">
@@ -359,7 +359,7 @@ export default function Features() {
                       </div>
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center gap-2.5 mb-1.5">
-                          <span className="font-mono text-[11px] text-zinc-500">
+                          <span className="font-mono text-[11px] text-zinc-400">
                             {item.step}
                           </span>
                           <h3 className="font-display font-bold text-base sm:text-lg uppercase tracking-wide text-white">
@@ -419,7 +419,7 @@ export default function Features() {
                 const Icon = step.icon;
                 const isRight = index % 2 === 0;
                 return (
-                  <motion.div
+                  <m.div
                     key={step.time}
                     initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -465,7 +465,7 @@ export default function Features() {
 
                     {/* Opposite Spacer */}
                     <div className="hidden md:block w-1/2" />
-                  </motion.div>
+                  </m.div>
                 );
               })}
             </div>
