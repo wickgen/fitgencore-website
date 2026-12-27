@@ -16,6 +16,7 @@ export default function Navbar() {
   const [showDropdown, setShowDropdown] = useState(false);
   const [showServicesDropdown, setShowServicesDropdown] = useState(false);
   const servicesCloseTimerRef = useRef(null);
+  const resetScrollOnCloseRef = useRef(false);
 
   const cancelServicesClose = () => {
     if (servicesCloseTimerRef.current) {
@@ -161,6 +162,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
+      if (document.body.style.position === "fixed") return;
       if (window.scrollY > 20) {
         setScrolled(true);
       } else {
@@ -170,6 +172,62 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // Lock background page scrolling while the mobile menu is open (iOS Safari & Android safe)
+  useEffect(() => {
+    if (!isOpen) return;
+
+    resetScrollOnCloseRef.current = false;
+    const scrollY = window.scrollY;
+    const openedPath = window.location.pathname;
+    const html = document.documentElement;
+    const body = document.body;
+
+    const prevHtmlOverflow = html.style.overflow;
+    const prevHtmlOverscroll = html.style.overscrollBehavior;
+    const prevBodyOverflow = body.style.overflow;
+    const prevBodyPosition = body.style.position;
+    const prevBodyTop = body.style.top;
+    const prevBodyLeft = body.style.left;
+    const prevBodyRight = body.style.right;
+    const prevBodyWidth = body.style.width;
+    const prevBodyOverscroll = body.style.overscrollBehavior;
+
+    html.style.overflow = "hidden";
+    html.style.overscrollBehavior = "none";
+    body.style.overflow = "hidden";
+    body.style.position = "fixed";
+    body.style.top = `-${scrollY}px`;
+    body.style.left = "0";
+    body.style.right = "0";
+    body.style.width = "100%";
+    body.style.overscrollBehavior = "none";
+
+    const mq = window.matchMedia("(min-width: 768px)");
+    const handleViewportChange = (e) => {
+      if (e.matches) setIsOpen(false);
+    };
+    mq.addEventListener("change", handleViewportChange);
+
+    return () => {
+      mq.removeEventListener("change", handleViewportChange);
+      html.style.overflow = prevHtmlOverflow;
+      html.style.overscrollBehavior = prevHtmlOverscroll;
+      body.style.overflow = prevBodyOverflow;
+      body.style.position = prevBodyPosition;
+      body.style.top = prevBodyTop;
+      body.style.left = prevBodyLeft;
+      body.style.right = prevBodyRight;
+      body.style.width = prevBodyWidth;
+      body.style.overscrollBehavior = prevBodyOverscroll;
+
+      const targetTop =
+        resetScrollOnCloseRef.current || window.location.pathname !== openedPath
+          ? 0
+          : scrollY;
+      window.scrollTo({ top: targetTop, left: 0, behavior: "instant" });
+    };
+  }, [isOpen]);
 
   // Close mobile menu and dropdowns on route change
   useEffect(() => {
@@ -181,6 +239,7 @@ export default function Navbar() {
   }, [location]);
 
   const handleLinkClick = () => {
+    resetScrollOnCloseRef.current = true;
     setIsOpen(false);
     window.scrollTo({
       top: 0,
@@ -217,7 +276,7 @@ export default function Navbar() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
             onClick={() => setIsOpen(false)}
-            className="md:hidden fixed inset-0 z-40 apple-glass-backdrop"
+            className="md:hidden fixed inset-0 z-40 apple-glass-backdrop touch-none overscroll-none"
           />
         )}
       </AnimatePresence>
@@ -478,7 +537,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.24, ease: [0.16, 1, 0.3, 1] }}
-            className="md:hidden w-full bg-transparent max-h-[calc(100dvh-4.25rem)] overflow-y-auto"
+            className="md:hidden w-full bg-transparent max-h-[calc(100dvh-4.25rem)] overflow-y-auto overscroll-contain"
           >
             <div className="px-4 sm:px-6 pt-6 pb-[max(2.5rem,env(safe-area-inset-bottom))] flex flex-col gap-5">
               {/* Mobile Services Accordion */}
