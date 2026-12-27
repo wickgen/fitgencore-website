@@ -10,6 +10,9 @@ import {
   QrCode,
   Clock,
   ShieldCheck,
+  Sparkles,
+  Activity,
+  MessageSquare,
 } from "lucide-react";
 import Button from "../components/Button";
 import SectionHeading from "../components/SectionHeading";
@@ -310,6 +313,118 @@ export default function Home() {
         </div>
       </section>
 
+      {/* WICKY AI SECTION */}
+      <section className="py-16 sm:py-24 md:py-32 border-b border-zinc-900 bg-black overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <SectionHeading
+            badge="03 / AI INTELLIGENCE"
+            title="MEET WICKY AI"
+            subtitle="Your intelligent fitness and operations assistant built into FITGENCORE—turning live gym data into clear insights, retention alerts, and smarter coaching."
+            align="center"
+            className="mx-auto mb-12 sm:mb-16 md:mb-20"
+          />
+
+          <div className="max-w-6xl mx-auto relative">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-8 lg:gap-y-6 lg:gap-x-16 items-center relative z-10">
+              {/* Intro (Top on mobile, Top-Left on desktop) */}
+              <div className="lg:col-span-7 lg:col-start-1 lg:row-start-1 lg:self-end flex flex-col text-left">
+                <div className="inline-flex items-center bg-white/[0.06] border border-white/15 text-white px-3.5 py-1 rounded-full text-[9px] sm:text-[10px] font-display font-bold uppercase tracking-wider w-fit mb-4 sm:mb-5">
+                  <span>Powered by WICKY AI</span>
+                </div>
+
+                <h3 className="font-display font-black text-[clamp(1.375rem,1rem+1.6vw,2.25rem)] text-white uppercase tracking-tight mb-3 sm:mb-4 leading-tight">
+                  Smarter Decisions. Effortless Operations.
+                </h3>
+
+                <p className="font-sans text-sm sm:text-base text-zinc-400 leading-relaxed max-w-xl">
+                  WICKY AI works right inside FITGENCORE—analyzing attendance
+                  trends, flagging upcoming renewal risks early, summarizing
+                  daily revenue, and helping trainers craft personalized workout
+                  and nutrition guidance in seconds.
+                </p>
+              </div>
+
+              {/* Wicky AI Mascot (Middle on mobile, Right column spanning both rows on desktop) */}
+              <div className="lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2 flex justify-center items-center py-2 lg:py-0">
+                <div className="relative group flex items-center justify-center max-w-full">
+                  {/* Electric blue -> cyan -> violet Apple-style luminous aura matching Wicky */}
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -inset-8 sm:-inset-12 z-0 flex items-center justify-center"
+                  >
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[95%] h-[88%] rounded-full bg-gradient-to-br from-blue-600/55 via-sky-500/40 to-violet-600/40 blur-[65px] sm:blur-[85px] md:blur-[105px] transition-transform duration-500 group-hover:scale-105" />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[72%] h-[72%] rounded-full bg-[radial-gradient(circle_at_center,rgba(56,189,248,0.36)_0%,rgba(37,99,235,0.28)_50%,transparent_100%)] blur-[36px] sm:blur-[48px]" />
+                  </div>
+
+                  <img
+                    src="/wicky-ai.webp"
+                    alt="WICKY AI Assistant for FITGENCORE"
+                    width="1254"
+                    height="1254"
+                    loading="lazy"
+                    decoding="async"
+                    className="relative z-10 w-auto max-h-[250px] sm:max-h-[340px] lg:max-h-[400px] object-contain drop-shadow-[0_24px_48px_rgba(37,99,235,0.28)] transform group-hover:-translate-y-2 transition-transform duration-500 select-none pointer-events-none"
+                  />
+                </div>
+              </div>
+
+              {/* Open 4-Capability Strip & CTA (Below Wicky on mobile, Bottom-Left on desktop) */}
+              <div className="lg:col-span-7 lg:col-start-1 lg:row-start-2 lg:self-start flex flex-col">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-5 sm:gap-6 py-6 border-y border-zinc-900 mb-7">
+                  <div className="flex flex-col items-start gap-2.5">
+                    <Sparkles className="w-5 h-5 text-white" />
+                    <span className="font-display text-[11px] font-bold text-zinc-200 uppercase tracking-wider">
+                      AI Insights
+                    </span>
+                  </div>
+
+                  <div className="flex flex-col items-start gap-2.5">
+                    <TrendingUp className="w-5 h-5 text-white" />
+                    <span className="font-display text-[11px] font-bold text-zinc-200 uppercase tracking-wider">
+                      Retention Alerts
+                    </span>
+                  </div>
+
+                  <div className="flex flex-col items-start gap-2.5">
+                    <Activity className="w-5 h-5 text-white" />
+                    <span className="font-display text-[11px] font-bold text-zinc-200 uppercase tracking-wider">
+                      Smart Coaching
+                    </span>
+                  </div>
+
+                  <div className="flex flex-col items-start gap-2.5">
+                    <MessageSquare className="w-5 h-5 text-white" />
+                    <span className="font-display text-[11px] font-bold text-zinc-200 uppercase tracking-wider">
+                      Instant Answers
+                    </span>
+                  </div>
+                </div>
+
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    <h4 className="text-xs font-bold text-white uppercase tracking-wider">
+                      Built Into Your Workflow
+                    </h4>
+                    <p className="text-xs text-zinc-400 mt-0.5">
+                      Always-on intelligence synced across your dashboard,
+                      trainers, and member activity.
+                    </p>
+                  </div>
+                  <Button
+                    to="/features"
+                    variant="outline"
+                    className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-5 sm:!py-2.5 !text-[10px] sm:!text-xs font-bold uppercase tracking-wider shrink-0"
+                  >
+                    Explore Wicky
+                    <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* STATISTICS */}
       <section className="py-14 sm:py-20 bg-black border-b border-zinc-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
@@ -354,7 +469,7 @@ export default function Home() {
       <section className="py-16 sm:py-24 md:py-32 border-b border-zinc-900 bg-black overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <SectionHeading
-            badge="03 / SMART ACCESS"
+            badge="04 / SMART ACCESS"
             title="QR ACCESS CONTROL"
             subtitle="Connect the FITGENCORE App with the dedicated FITGENCORE QR Scanner Device for fast, contactless gym entry. Members scan their in-app QR pass at the entrance to verify memberships and log attendance automatically in real time."
             align="center"
@@ -480,7 +595,7 @@ export default function Home() {
       <section className="py-16 sm:py-24 md:py-32 border-b border-zinc-900 bg-black overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <SectionHeading
-            badge="04 / MOBILE PLATFORM"
+            badge="05 / MOBILE PLATFORM"
             title="FITGENCORE APP"
             subtitle="Dominate your fitness journey with the FITGENCORE App. Built to complete the FITGENCORE ecosystem, it brings fitness users, personal trainers, and gyms together in one powerful platform designed for the next generation of fitness."
             align="center"

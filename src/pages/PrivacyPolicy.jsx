@@ -1,22 +1,29 @@
+import { Link } from "react-router-dom";
 import SectionHeading from "../components/SectionHeading";
 import SEO from "../components/SEO";
 
 export default function PrivacyPolicy() {
   return (
-    <div className="bg-black text-white min-h-[85dvh] pt-24 pb-14 sm:pt-28 sm:pb-16 md:pt-36 md:pb-24 relative overflow-hidden">
+    <div className="bg-black text-white min-h-[85dvh] pt-24 pb-16 sm:pt-28 sm:pb-20 md:pt-36 md:pb-28 relative overflow-hidden">
       <SEO
         title="Privacy Policy | FITGENCORE"
-        description="Read FITGENCORE's privacy policy and learn how Wickgen (Private) Limited protects personal and gym data."
+        description="Read FITGENCORE's Privacy Policy and learn how Wickgen (Private) Limited protects personal, gym, mobile app, and QR access data."
         canonical="/privacy-policy"
       />
-      {/* Background radial accent */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[800px] h-[300px] bg-white/[0.03] rounded-full blur-[100px] pointer-events-none" />
+      {/* Corner luminous gradient blooms matching site design */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] z-0"
+      >
+        <div className="absolute -top-24 -left-24 sm:-top-28 sm:-left-20 w-[260px] h-[260px] sm:w-[380px] sm:h-[340px] rounded-full bg-gradient-to-br from-blue-600/35 via-sky-400/20 to-violet-500/10 blur-[85px] sm:blur-[110px]" />
+        <div className="absolute -top-20 -right-24 sm:-right-20 w-[260px] h-[240px] sm:w-[360px] sm:h-[300px] rounded-full bg-gradient-to-bl from-fuchsia-500/30 via-violet-500/20 to-blue-600/10 blur-[85px] sm:blur-[110px]" />
+      </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         <SectionHeading
           badge="LEGAL / PRIVACY"
           title="PRIVACY POLICY"
-          subtitle="Effective Date: October 20, 2026"
+          subtitle="Effective Date: December 27, 2026"
           align="left"
           as="h1"
           className="mb-12"
@@ -39,22 +46,22 @@ export default function PrivacyPolicy() {
             By accessing or using FITGENCORE services, you acknowledge the data practices described in this Privacy Policy.
           </p>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 1 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               1. Information We May Collect
-            </h3>
+            </h2>
             <p className="mb-6">
               The information we collect depends on how you interact with FITGENCORE and the services you use.
             </p>
 
             <div className="space-y-6 pl-4 border-l border-zinc-800">
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
                   Personal and Account Information
-                </h4>
+                </h3>
                 <p className="mb-2">We may collect information such as:</p>
                 <ul className="list-disc pl-5 space-y-1">
                   <li>Full name</li>
@@ -71,9 +78,9 @@ export default function PrivacyPolicy() {
               </div>
 
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
                   Fitness and Wellness Information
-                </h4>
+                </h3>
                 <p className="mb-2">Where relevant to the services being provided, information may include:</p>
                 <ul className="list-disc pl-5 space-y-1 mb-3">
                   <li>Fitness goals</li>
@@ -86,7 +93,7 @@ export default function PrivacyPolicy() {
                   <li>Other fitness and wellness-related information</li>
                 </ul>
                 <p className="mb-2">
-                  Certain fitness, biometric, wellness, physiological, or body-related information may receive additional protection under applicable law.
+                  Certain fitness, health, wellness, physiological, or body-related information may receive additional protection under applicable law.
                 </p>
                 <p>
                   Where required, we will process such information subject to appropriate safeguards and any required lawful basis, authorization, or consent.
@@ -94,9 +101,9 @@ export default function PrivacyPolicy() {
               </div>
 
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
                   Business and Professional Information
-                </h4>
+                </h3>
                 <p className="mb-2">
                   When our services are used by gyms, fitness professionals, businesses, or other organizations, we may process information including:
                 </p>
@@ -115,9 +122,9 @@ export default function PrivacyPolicy() {
               </div>
 
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
                   Membership and Activity Information
-                </h4>
+                </h3>
                 <p className="mb-2">Depending on the services used, we may process information relating to:</p>
                 <ul className="list-disc pl-5 space-y-1">
                   <li>Memberships</li>
@@ -133,31 +140,32 @@ export default function PrivacyPolicy() {
               </div>
 
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
-                  Biometric and Access Information
-                </h4>
-                <p className="mb-2">Where biometric, authentication, or smart-access technologies are used, information may include:</p>
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                  QR Access and Check-In Information
+                </h3>
+                <p className="mb-2">
+                  When using the FITGENCORE Mobile App together with the FITGENCORE QR Scanner Device or other connected smart-access technologies, information processed may include:
+                </p>
                 <ul className="list-disc pl-5 space-y-1 mb-3">
-                  <li>Entry and exit records</li>
-                  <li>Attendance timestamps</li>
-                  <li>Access permissions</li>
-                  <li>Authentication events</li>
-                  <li>Device identifiers</li>
-                  <li>Credential identifiers</li>
-                  <li>Biometric identifiers or templates, where applicable</li>
+                  <li>Unique or dynamic member QR access pass tokens</li>
+                  <li>Entry, check-in, and attendance timestamps</li>
+                  <li>Membership verification status and access permissions</li>
+                  <li>Authentication and QR scan events</li>
+                  <li>FITGENCORE QR Scanner Device and terminal identifiers</li>
+                  <li>Branch or entrance location records</li>
                 </ul>
                 <p className="mb-2">
-                  The exact information processed depends on the technology, hardware, configuration, customer requirements, and services being used.
+                  The exact information processed depends on the hardware, branch configuration, customer requirements, and FITGENCORE services in use.
                 </p>
                 <p>
-                  Biometric information will be handled with additional care and subject to applicable legal requirements.
+                  Access and check-in records are handled with appropriate security safeguards under WICKGUARD+ and subject to applicable legal requirements.
                 </p>
               </div>
 
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
                   Technical Information
-                </h4>
+                </h3>
                 <p className="mb-2">When users interact with our digital services, we may automatically collect information including:</p>
                 <ul className="list-disc pl-5 space-y-1">
                   <li>IP address</li>
@@ -175,9 +183,9 @@ export default function PrivacyPolicy() {
               </div>
 
               <div>
-                <h4 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
+                <h3 className="font-display font-bold text-xs uppercase tracking-wider text-white mb-2">
                   Location Information
-                </h4>
+                </h3>
                 <p className="mb-2">
                   Certain features may use approximate or precise location information where reasonably necessary.
                 </p>
@@ -191,13 +199,13 @@ export default function PrivacyPolicy() {
             </div>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 2 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               2. How We Use Information
-            </h3>
+            </h2>
             <p className="mb-3">We may process information where reasonably necessary to:</p>
             <ul className="list-disc pl-5 space-y-1 mb-4">
               <li>Provide, operate, and maintain our services</li>
@@ -228,13 +236,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 3 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               3. Business Customers and Data Responsibilities
-            </h3>
+            </h2>
             <p className="mb-3">
               Businesses and organizations using FITGENCORE may collect, upload, manage, access, or otherwise process personal information relating to their members, employees, trainers, customers, visitors, or other individuals.
             </p>
@@ -253,7 +261,7 @@ export default function PrivacyPolicy() {
               <li>Protecting account credentials</li>
               <li>Configuring their systems responsibly</li>
               <li>Responding to applicable requests from individuals</li>
-              <li>Complying with applicable privacy, employment, biometric, surveillance, and data-protection requirements</li>
+              <li>Complying with applicable privacy, employment, access-control, surveillance, and data-protection requirements</li>
             </ul>
             <p className="mb-2">
               A business customer must not use FITGENCORE to collect, store, monitor, access, disclose, or otherwise process personal information unlawfully.
@@ -266,13 +274,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 4 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               4. User and Account Responsibilities
-            </h3>
+            </h2>
             <p className="mb-2">
               Users are responsible for maintaining the confidentiality and security of their account credentials.
             </p>
@@ -294,13 +302,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 5 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               5. How We Share Information
-            </h3>
+            </h2>
             <p className="text-white font-semibold mb-3">
               FITGENCORE does not sell personal information.
             </p>
@@ -334,13 +342,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 6 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               6. Third-Party Services and Technologies
-            </h3>
+            </h2>
             <p className="mb-3">
               FITGENCORE may rely on or integrate with third-party services, technologies, hardware, infrastructure, software, or platforms.
             </p>
@@ -370,13 +378,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 7 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               7. Data Security
-            </h3>
+            </h2>
             <p className="mb-2">
               We use reasonable technical and organizational measures designed to protect personal information against:
             </p>
@@ -389,14 +397,15 @@ export default function PrivacyPolicy() {
               <li>Destruction</li>
               <li>Account compromise</li>
             </ul>
-            <p className="mb-2">Depending on the relevant service and risk, safeguards may include:</p>
+            <p className="mb-2">Depending on the relevant service and risk, safeguards—including our WICKGUARD+ security layer—may include:</p>
             <ul className="list-disc pl-5 space-y-1 mb-4">
               <li>Authentication controls</li>
               <li>Role-based permissions</li>
-              <li>Encryption</li>
+              <li>Encryption in transit and at rest</li>
+              <li>Dynamic QR pass validation</li>
               <li>Security logging</li>
               <li>Monitoring</li>
-              <li>Secure infrastructure</li>
+              <li>Secure cloud infrastructure</li>
               <li>Backups</li>
               <li>Access restrictions</li>
               <li>Other appropriate security measures</li>
@@ -412,13 +421,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 8 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               8. Security Incidents and Circumstances Outside Our Control
-            </h3>
+            </h2>
             <p className="mb-3">
               Where we become aware of a personal-data or security incident for which Wickgen (Private) Limited has responsibility, we will take reasonable steps appropriate to the circumstances and comply with applicable legal obligations.
             </p>
@@ -440,13 +449,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 9 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               9. Data Retention
-            </h3>
+            </h2>
             <p className="mb-2">
               We retain personal information only for as long as reasonably necessary for the purposes for which it was collected or as necessary to:
             </p>
@@ -472,13 +481,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 10 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               10. Privacy Rights
-            </h3>
+            </h2>
             <p className="mb-2">
               Individuals may have rights relating to their personal information under applicable law.
             </p>
@@ -505,13 +514,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 11 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               11. Fitness and Wellness Information
-            </h3>
+            </h2>
             <p className="mb-2">
               FITGENCORE may provide information, tools, analytics, recommendations, or experiences relating to fitness, training, wellness, performance, or nutrition.
             </p>
@@ -526,13 +535,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 12 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               12. Children and Minors
-            </h3>
+            </h2>
             <p className="mb-2">
               Certain fitness services may be available to minors where appropriate and legally permitted.
             </p>
@@ -547,21 +556,21 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 13 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               13. Cookies and Similar Technologies
-            </h3>
+            </h2>
             <p className="mb-2">
               Our websites and digital services may use cookies, local storage, analytics technologies, and similar mechanisms to:
             </p>
             <ul className="list-disc pl-5 space-y-1 mb-4">
-              <li>Maintain functionality</li>
+              <li>Maintain core site and app functionality</li>
               <li>Authenticate users</li>
               <li>Maintain sessions</li>
-              <li>Remember preferences</li>
+              <li>Remember preferences such as country and display settings</li>
               <li>Understand how services are used</li>
               <li>Measure performance</li>
               <li>Diagnose technical problems</li>
@@ -576,13 +585,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 14 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               14. International Data Processing
-            </h3>
+            </h2>
             <p className="mb-2">
               Some service providers, infrastructure, technologies, or systems used by FITGENCORE may process or store information outside Sri Lanka.
             </p>
@@ -594,13 +603,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 15 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               15. Changes to Services and Data Practices
-            </h3>
+            </h2>
             <p className="mb-2">
               FITGENCORE is continually evolving, and our technologies, services, features, infrastructure, and business operations may change over time.
             </p>
@@ -612,13 +621,13 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 16 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               16. Changes to This Privacy Policy
-            </h3>
+            </h2>
             <p className="mb-2">We may modify this Privacy Policy from time to time to reflect:</p>
             <ul className="list-disc pl-5 space-y-1 mb-4">
               <li>Changes to our services</li>
@@ -643,19 +652,31 @@ export default function PrivacyPolicy() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 17 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               17. Contact Us
-            </h3>
+            </h2>
             <p className="mb-4">
               If you have questions, concerns, or requests relating to this Privacy Policy or the processing of personal information, please contact:
             </p>
             <div className="rounded-2xl border border-white/[0.12] bg-gradient-to-b from-zinc-900/80 via-zinc-950/95 to-black p-6 space-y-2 mb-4 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)]">
-              <p className="font-bold text-white">Wickgen (Private) Limited</p>
+              <p className="font-bold text-white">
+                <a
+                  href="https://wickgen.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Wickgen (Private) Limited
+                </a>
+              </p>
               <p className="font-bold text-white">FITGENCORE</p>
+              <p className="text-zinc-300">
+                Address: No: 63/A Devi Road, Kandy, Sri Lanka.
+              </p>
               <p>
                 Email:{" "}
                 <a
@@ -665,13 +686,32 @@ export default function PrivacyPolicy() {
                   fitgencore@gmail.com
                 </a>
               </p>
+              <p>
+                Phone:{" "}
+                <a
+                  href="tel:+94777344299"
+                  className="text-white font-semibold hover:underline"
+                >
+                  +94 777 344 299
+                </a>
+              </p>
+              <p className="pt-1 text-xs text-zinc-400">
+                You can also review our{" "}
+                <Link
+                  to="/terms-of-service"
+                  className="text-white underline hover:text-zinc-200"
+                >
+                  Terms of Service
+                </Link>
+                .
+              </p>
             </div>
             <p>
               We may request information reasonably necessary to verify your identity or identify the relevant account, service, organization, or processing activity before responding to certain privacy requests.
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           <div className="pt-4 text-xs text-zinc-400 space-y-1">
             <p>© 2026 <strong>Wickgen (Private) Limited. All rights reserved.</strong></p>

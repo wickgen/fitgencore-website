@@ -1,22 +1,29 @@
+import { Link } from "react-router-dom";
 import SectionHeading from "../components/SectionHeading";
 import SEO from "../components/SEO";
 
 export default function TermsOfService() {
   return (
-    <div className="bg-black text-white min-h-[85dvh] pt-24 pb-14 sm:pt-28 sm:pb-16 md:pt-36 md:pb-24 relative overflow-hidden">
+    <div className="bg-black text-white min-h-[85dvh] pt-24 pb-16 sm:pt-28 sm:pb-20 md:pt-36 md:pb-28 relative overflow-hidden">
       <SEO
         title="Terms of Service | FITGENCORE"
-        description="Terms of service and subscription agreement for using the FITGENCORE gym management platform."
+        description="Terms of Service governing access to the FITGENCORE Management System, FITGENCORE Mobile App, and FITGENCORE QR Scanner Device."
         canonical="/terms-of-service"
       />
-      {/* Background radial accent */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[800px] h-[300px] bg-white/[0.03] rounded-full blur-[100px] pointer-events-none" />
+      {/* Corner luminous gradient blooms matching site design */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[420px] z-0"
+      >
+        <div className="absolute -top-24 -left-24 sm:-top-28 sm:-left-20 w-[260px] h-[260px] sm:w-[380px] sm:h-[340px] rounded-full bg-gradient-to-br from-blue-600/35 via-sky-400/20 to-violet-500/10 blur-[85px] sm:blur-[110px]" />
+        <div className="absolute -top-20 -right-24 sm:-right-20 w-[260px] h-[240px] sm:w-[360px] sm:h-[300px] rounded-full bg-gradient-to-bl from-fuchsia-500/30 via-violet-500/20 to-blue-600/10 blur-[85px] sm:blur-[110px]" />
+      </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         <SectionHeading
           badge="LEGAL / TERMS"
           title="TERMS OF SERVICE"
-          subtitle="Effective Date: October 20, 2026"
+          subtitle="Effective Date: December 27, 2026"
           align="left"
           as="h1"
           className="mb-12"
@@ -39,27 +46,27 @@ export default function TermsOfService() {
             If you do not agree to these Terms, you must not use the relevant FITGENCORE services.
           </p>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 1 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               1. About FITGENCORE
-            </h3>
+            </h2>
             <p className="mb-3">
-              FITGENCORE provides fitness-focused digital platforms, technologies, systems, integrations, and related services designed to support individuals, fitness professionals, gyms, fitness businesses, and other organizations.
+              FITGENCORE provides a connected fitness ecosystem—including the FITGENCORE Management System, the FITGENCORE Mobile App, the FITGENCORE QR Scanner Device, WICKGUARD+ security protections, and related services—designed to support individuals, fitness professionals, gyms, fitness businesses, and multi-branch organizations.
             </p>
             <p className="mb-2">Depending on the service, FITGENCORE may provide functionality relating to:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
               <li>Membership management</li>
-              <li>Attendance and access management</li>
-              <li>Billing and payment management</li>
-              <li>Staff and trainer management</li>
-              <li>Workout and training management</li>
-              <li>Fitness and wellness information</li>
-              <li>Business operations</li>
-              <li>Reporting and analytics</li>
-              <li>Hardware and technology integrations</li>
+              <li>Smart QR attendance and access control</li>
+              <li>Billing, recurring plans, and payment management</li>
+              <li>Staff and personal trainer management</li>
+              <li>Workout and diet plan management</li>
+              <li>Fitness and wellness progress tracking</li>
+              <li>Multi-branch business operations</li>
+              <li>Reporting and AI-assisted analytics</li>
+              <li>FITGENCORE QR Scanner Device and technology integrations</li>
               <li>Other fitness-related technologies and services</li>
             </ul>
             <p>
@@ -67,13 +74,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 2 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               2. Eligibility and Authority
-            </h3>
+            </h2>
             <p className="mb-2">
               You must have the legal capacity and authority required to enter into these Terms.
             </p>
@@ -88,13 +95,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 3 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               3. User Accounts
-            </h3>
+            </h2>
             <p className="mb-2">Users and business customers are responsible for:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
               <li>Providing accurate and reasonably current account information</li>
@@ -115,13 +122,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 4 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               4. Acceptable Use
-            </h3>
+            </h2>
             <p className="mb-2">You must use FITGENCORE lawfully and responsibly.</p>
             <p className="mb-2">You must not:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
@@ -132,7 +139,8 @@ export default function TermsOfService() {
               <li>Interfere with or disrupt FITGENCORE or systems connected to it</li>
               <li>Use FITGENCORE to unlawfully monitor, track, identify, or collect information about another person</li>
               <li>Upload or process information you are not authorized to use</li>
-              <li>Misuse personal, biometric, membership, business, or other information available through FITGENCORE</li>
+              <li>Share, forge, duplicate, or misuse FITGENCORE App QR access passes to gain unauthorized facility entry</li>
+              <li>Misuse personal, access-control, membership, business, or other information available through FITGENCORE</li>
               <li>Attempt to obtain source code through unauthorized means</li>
               <li>Reverse engineer, decompile, disassemble, reproduce, or recreate FITGENCORE except where such restriction is prohibited by applicable law</li>
               <li>Copy, modify, distribute, resell, sublicense, or commercially exploit FITGENCORE without written authorization</li>
@@ -145,13 +153,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 5 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               5. Business Customer Responsibilities
-            </h3>
+            </h2>
             <p className="mb-2">
               Businesses and organizations using FITGENCORE are responsible for their use and configuration of the services.
             </p>
@@ -163,7 +171,7 @@ export default function TermsOfService() {
               <li>Ensuring they have authority to collect and use information entered into FITGENCORE</li>
               <li>Providing required notices to members, employees, visitors, or other individuals</li>
               <li>Obtaining required permissions or consent</li>
-              <li>Using biometric, attendance, access-control, or similar functionality lawfully</li>
+              <li>Using QR access, attendance, access-control, or similar functionality lawfully</li>
               <li>Maintaining the security of customer-controlled devices and networks</li>
               <li>Ensuring employees and authorized users use FITGENCORE appropriately</li>
               <li>Complying with applicable legal, employment, privacy, consumer, and regulatory requirements</li>
@@ -173,13 +181,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 6 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               6. Subscriptions, Fees and Payments
-            </h3>
+            </h2>
             <p className="mb-2">
               Certain FITGENCORE products, services, features, integrations, installations, or functionality may require payment.
             </p>
@@ -214,13 +222,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 7 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               7. Customer Data
-            </h3>
+            </h2>
             <p className="mb-2">
               As between Wickgen and the customer, customers retain their rights in information they lawfully provide to FITGENCORE.
             </p>
@@ -248,46 +256,45 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 8 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
-              8. Biometric and Access Technologies
-            </h3>
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+              8. QR Access Control and Hardware Technologies
+            </h2>
             <p className="mb-2">
-              Certain FITGENCORE services may integrate with biometric, authentication, attendance, access-control, or related technologies.
+              FITGENCORE provides smart QR access control combining the FITGENCORE Mobile App with the dedicated FITGENCORE QR Scanner Device, as well as related authentication, attendance, and access-control technologies.
             </p>
             <p className="mb-2">The operation of such technologies may depend on:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
-              <li>Hardware</li>
-              <li>Network connectivity</li>
-              <li>Electricity</li>
-              <li>Customer configuration</li>
+              <li>The FITGENCORE QR Scanner Device and connected hardware</li>
+              <li>Mobile device compatibility and FITGENCORE App availability</li>
+              <li>Network and internet connectivity</li>
+              <li>Electricity and physical installation conditions</li>
+              <li>Customer configuration and active membership records</li>
               <li>Third-party systems</li>
-              <li>Device condition</li>
-              <li>User enrollment</li>
-              <li>Integration availability</li>
+              <li>Device condition and firmware updates</li>
               <li>Other technical factors</li>
             </ul>
             <p className="mb-2">
-              Business customers are responsible for ensuring that their deployment and use of such technologies complies with applicable law and that required notices, permissions, authorizations, or consent are obtained where responsibility rests with them.
+              Members must keep their FITGENCORE App QR access passes personal and must not transfer or share passes to circumvent facility entry controls. Business customers are responsible for ensuring that their deployment and use of QR access and attendance technologies complies with applicable law and that required notices, permissions, or authorizations are provided where responsibility rests with them.
             </p>
             <p className="mb-2">
-              No access-control or authentication technology can guarantee that unauthorized access, identification errors, device failures, or other incidents will never occur.
+              No access-control or authentication technology can guarantee that unauthorized access, scanning errors, device failures, or connectivity interruptions will never occur.
             </p>
             <p>
-              Customers should maintain appropriate operational and security procedures suitable for their facilities.
+              Customers should maintain appropriate operational and physical security procedures suitable for their facilities.
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 9 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               9. Third-Party Services, Hardware and Integrations
-            </h3>
+            </h2>
             <p className="mb-2">FITGENCORE may integrate with or depend on third-party:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
               <li>Hardware</li>
@@ -316,13 +323,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 10 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               10. Fitness and Wellness Information
-            </h3>
+            </h2>
             <p className="mb-2">
               FITGENCORE may provide information, tools, plans, analytics, recommendations, or functionality relating to fitness, training, nutrition, performance, or wellness.
             </p>
@@ -343,13 +350,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 11 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               11. Intellectual Property
-            </h3>
+            </h2>
             <p className="mb-2">
               FITGENCORE and its underlying technologies, including its software, source code, object code, interfaces, systems, architecture, databases, designs, workflows, documentation, graphics, branding, logos, trademarks, content, and other proprietary materials, are owned by or licensed to <strong>Wickgen (Private) Limited</strong>, except where expressly stated otherwise.
             </p>
@@ -375,13 +382,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 12 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               12. Service Availability
-            </h3>
+            </h2>
             <p className="mb-2">We aim to provide reliable and secure services.</p>
             <p className="mb-2">
               However, FITGENCORE is provided through technologies that may occasionally experience interruptions, maintenance, updates, connectivity problems, hardware failures, third-party outages, or other technical issues.
@@ -401,13 +408,13 @@ export default function TermsOfService() {
             <p>Where reasonably practical, we may seek to minimize disruption.</p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 13 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               13. Changes to Services
-            </h3>
+            </h2>
             <p className="mb-2">FITGENCORE is continually evolving.</p>
             <p className="mb-2">
               We may introduce, modify, update, replace, improve, or discontinue features, technologies, integrations, interfaces, or services.
@@ -427,13 +434,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 14 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               14. Suspension and Termination
-            </h3>
+            </h2>
             <p className="mb-2">
               Wickgen may restrict, suspend, or terminate access to FITGENCORE where reasonably necessary, including where:
             </p>
@@ -461,13 +468,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 15 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               15. Disclaimer of Warranties
-            </h3>
+            </h2>
             <p className="mb-2">
               To the maximum extent permitted by applicable law, FITGENCORE services are provided on an <strong>"as available"</strong> basis.
             </p>
@@ -488,13 +495,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 16 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               16. Limitation of Liability
-            </h3>
+            </h2>
             <p className="mb-2">
               To the maximum extent permitted by applicable law, Wickgen (Private) Limited shall not be liable for indirect, incidental, special, exemplary, punitive, or consequential losses arising from or relating to the use of FITGENCORE.
             </p>
@@ -520,13 +527,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 17 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               17. Indemnification
-            </h3>
+            </h2>
             <p className="mb-2">
               To the extent permitted by applicable law, a business customer agrees to indemnify and hold harmless Wickgen (Private) Limited from third-party claims, losses, liabilities, damages, or reasonable costs arising directly from:
             </p>
@@ -543,18 +550,25 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 18 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               18. Privacy
-            </h3>
+            </h2>
             <p className="mb-2">
               Use of FITGENCORE may involve the processing of personal information.
             </p>
             <p className="mb-2">
-              Our handling of personal information is described in the applicable <strong>FITGENCORE Privacy Policy</strong>.
+              Our handling of personal information is described in the applicable{" "}
+              <Link
+                to="/privacy-policy"
+                className="text-white font-semibold underline hover:text-zinc-200"
+              >
+                FITGENCORE Privacy Policy
+              </Link>
+              .
             </p>
             <p className="mb-2">
               Business customers may have additional responsibilities relating to personal information they collect, control, or submit through FITGENCORE.
@@ -564,13 +578,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 19 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               19. Changes to These Terms
-            </h3>
+            </h2>
             <p className="mb-2">We may update these Terms from time to time to reflect changes to:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
               <li>FITGENCORE services</li>
@@ -591,13 +605,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 20 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               20. Governing Law
-            </h3>
+            </h2>
             <p className="mb-2">
               These Terms are governed by and interpreted in accordance with the laws of <strong>Sri Lanka</strong>, without regard to conflict-of-law principles, except where mandatory applicable law requires otherwise.
             </p>
@@ -606,13 +620,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 21 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               21. Severability
-            </h3>
+            </h2>
             <p className="mb-2">
               If any provision of these Terms is determined to be invalid, unlawful, or unenforceable, that provision will be interpreted or limited to the minimum extent necessary where legally permissible.
             </p>
@@ -621,13 +635,13 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 22 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               22. Entire Agreement and Additional Terms
-            </h3>
+            </h2>
             <p className="mb-2">These Terms form part of the agreement governing use of FITGENCORE.</p>
             <p className="mb-2">Additional terms may apply through:</p>
             <ul className="list-disc pl-5 space-y-1 mb-3">
@@ -645,19 +659,31 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           {/* Section 23 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
+            <h2 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               23. Contact Us
-            </h3>
+            </h2>
             <p className="mb-4">
               For questions regarding these Terms of Service, please contact:
             </p>
             <div className="rounded-2xl border border-white/[0.12] bg-gradient-to-b from-zinc-900/80 via-zinc-950/95 to-black p-6 space-y-2 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)]">
-              <p className="font-bold text-white">Wickgen (Private) Limited</p>
+              <p className="font-bold text-white">
+                <a
+                  href="https://wickgen.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Wickgen (Private) Limited
+                </a>
+              </p>
               <p className="font-bold text-white">FITGENCORE</p>
+              <p className="text-zinc-300">
+                Address: No: 63/A Devi Road, Kandy, Sri Lanka.
+              </p>
               <p>
                 Email:{" "}
                 <a
@@ -667,10 +693,29 @@ export default function TermsOfService() {
                   fitgencore@gmail.com
                 </a>
               </p>
+              <p>
+                Phone:{" "}
+                <a
+                  href="tel:+94777344299"
+                  className="text-white font-semibold hover:underline"
+                >
+                  +94 777 344 299
+                </a>
+              </p>
+              <p className="pt-1 text-xs text-zinc-400">
+                You can also review our{" "}
+                <Link
+                  to="/privacy-policy"
+                  className="text-white underline hover:text-zinc-200"
+                >
+                  Privacy Policy
+                </Link>
+                .
+              </p>
             </div>
           </div>
 
-          <hr className="border-zinc-800" />
+          <hr className="border-zinc-900" />
 
           <div className="pt-4 text-xs text-zinc-400 space-y-1">
             <p>© 2026 <strong>Wickgen (Private) Limited. All rights reserved.</strong></p>
