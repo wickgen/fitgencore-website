@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 
 import Home from '../pages/Home';
 import Features from '../pages/Features';
@@ -46,6 +46,7 @@ export default function AppRoutes() {
         <Route path="/app-coming-soon" element={<AppComingSoon />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/terms-of-service" element={<TermsOfService />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>
   );

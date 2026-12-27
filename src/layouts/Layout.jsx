@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
@@ -19,15 +18,9 @@ export default function Layout({ children, hideFooter = false, bgClass = "bg-bla
   return (
     <div className={`min-h-screen min-h-dvh ${bgClass} flex flex-col antialiased custom-scrollbar w-full overflow-x-clip`}>
       <Navbar />
-      <motion.main
-        key={pathname}
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.3, ease: 'easeOut' }}
-        className="flex-grow w-full overflow-x-clip"
-      >
+      <main key={pathname} className="flex-grow w-full overflow-x-clip">
         {children}
-      </motion.main>
+      </main>
       {!hideFooter && <Footer />}
     </div>
   );
