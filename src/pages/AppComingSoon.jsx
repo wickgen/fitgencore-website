@@ -45,15 +45,15 @@ export default function AppComingSoon() {
         description="The FITGENCORE member app is launching soon on iOS and Android. Seamless check-ins, workout tracking, and membership management on your phone."
         canonical="/app-coming-soon"
       />
-      <div className="relative min-h-[92vh] flex flex-col justify-center pt-32 pb-20 md:pt-40 md:pb-28 bg-black text-white overflow-hidden">
+      <div className="relative min-h-[90dvh] flex flex-col justify-center pt-24 pb-14 sm:pt-32 sm:pb-20 md:pt-40 md:pb-28 bg-black text-white overflow-hidden">
         {/* Subtle Ambient Background */}
         <div className="absolute inset-0 z-0 pointer-events-none">
-          <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-white/[0.03] rounded-full blur-[140px]" />
+          <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[700px] h-[500px] bg-white/[0.03] rounded-full blur-[140px]" />
           <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] opacity-40" />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             
             {/* Left Column: Information & Early Access */}
             <div className="lg:col-span-7 flex flex-col items-start">
@@ -62,13 +62,13 @@ export default function AppComingSoon() {
                 <span>01 / MOBILE ACCESS • COMING SOON</span>
               </div>
 
-              <h1 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tighter leading-none select-text mb-6">
+              <h1 className="font-display font-black text-[clamp(2.125rem,1.3rem+3.8vw,4.5rem)] uppercase tracking-tighter leading-[1.02] select-text mb-6">
                 THE FUTURE IN <br />
                 <span className="text-zinc-500">YOUR POCKET.</span>
               </h1>
 
               <p className="font-sans text-sm sm:text-base text-zinc-400 max-w-xl leading-relaxed mb-10">
-                The future of fitness starts with FITGENCORE. We are engineering a high-performance mobile application designed to give members, athletes, and fitness professionals complete control over workouts, smart biometric access, and live training progress.
+                The future of fitness starts with FITGENCORE. We are engineering a high-performance mobile application designed to give members, athletes, and fitness professionals complete control over workouts, smart QR access, and live training progress.
               </p>
 
               {/* Early Access Invite Form */}
@@ -86,12 +86,12 @@ export default function AppComingSoon() {
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="Enter your email address"
                         required
-                        className="w-full pl-11 pr-4 py-3 bg-white/5 border border-white/15 text-white font-sans text-sm focus:border-white focus:outline-none transition-colors tracking-wide placeholder:text-zinc-500 rounded-none"
+                        className="w-full pl-11 pr-5 py-3 bg-white/5 border border-white/15 text-white font-sans text-base sm:text-sm focus:border-white focus:outline-none transition-colors tracking-wide placeholder:text-zinc-500 rounded-full"
                       />
                     </div>
                     <button
                       type="submit"
-                      className="px-6 py-3 bg-white text-black font-display font-black text-xs tracking-widest uppercase hover:bg-zinc-200 transition-colors shrink-0 flex items-center justify-center gap-2 select-none"
+                      className="px-6 py-3 bg-white text-black font-display font-black text-xs tracking-widest uppercase hover:bg-zinc-200 transition-colors shrink-0 flex items-center justify-center gap-2 select-none rounded-full"
                     >
                       <span>Request Invite</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -117,28 +117,28 @@ export default function AppComingSoon() {
                 <span className="text-[10px] font-display font-bold uppercase tracking-widest text-zinc-500">
                   Launching Soon On
                 </span>
-                <div className="grid grid-cols-2 gap-2 sm:gap-3 max-w-sm w-full">
+                <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-2.5 sm:gap-3 max-w-sm w-full">
                   {/* Apple App Store Button */}
-                  <div className="flex items-center justify-center sm:justify-start gap-2 sm:gap-3 bg-white/5 border border-white/15 hover:border-white/30 px-2.5 py-2 sm:px-4 sm:py-2.5 transition-colors select-none w-full">
+                  <div className="flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3 bg-white/5 border border-white/15 hover:border-white/30 px-4 py-2.5 sm:px-5 rounded-full transition-colors select-none w-full">
                     <AppleLogo className="w-4 h-4 sm:w-5 sm:h-5 text-white shrink-0" />
                     <div className="text-left leading-tight">
-                      <div className="text-[7px] sm:text-[8px] text-zinc-400 font-sans uppercase tracking-wider whitespace-nowrap">
+                      <div className="text-[8px] sm:text-[9px] text-zinc-400 font-sans uppercase tracking-wider whitespace-nowrap">
                         Download on the
                       </div>
-                      <div className="text-[10px] sm:text-xs text-white font-display font-black uppercase tracking-wider whitespace-nowrap">
+                      <div className="text-xs text-white font-display font-black uppercase tracking-wider whitespace-nowrap">
                         App Store
                       </div>
                     </div>
                   </div>
 
                   {/* Google Play Store Button */}
-                  <div className="flex items-center justify-center sm:justify-start gap-2 sm:gap-3 bg-white/5 border border-white/15 hover:border-white/30 px-2.5 py-2 sm:px-4 sm:py-2.5 transition-colors select-none w-full">
+                  <div className="flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3 bg-white/5 border border-white/15 hover:border-white/30 px-4 py-2.5 sm:px-5 rounded-full transition-colors select-none w-full">
                     <PlayStoreLogo className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
                     <div className="text-left leading-tight">
-                      <div className="text-[7px] sm:text-[8px] text-zinc-400 font-sans uppercase tracking-wider whitespace-nowrap">
+                      <div className="text-[8px] sm:text-[9px] text-zinc-400 font-sans uppercase tracking-wider whitespace-nowrap">
                         Get it on
                       </div>
-                      <div className="text-[10px] sm:text-xs text-white font-display font-black uppercase tracking-wider whitespace-nowrap">
+                      <div className="text-xs text-white font-display font-black uppercase tracking-wider whitespace-nowrap">
                         Google Play
                       </div>
                     </div>
@@ -150,8 +150,15 @@ export default function AppComingSoon() {
             {/* Right Column: Phone Showcase Mockup */}
             <div className="lg:col-span-5 flex justify-center items-center relative">
               <div className="relative w-full max-w-sm sm:max-w-md flex flex-col items-center">
-                {/* Back Light Glow */}
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-80 bg-white/10 rounded-full blur-3xl pointer-events-none" />
+                {/* Apple-style multi-layered luminous gradient glow behind the phone */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -inset-x-6 -inset-y-4 sm:-inset-x-10 sm:-inset-y-6 z-0 flex items-center justify-center"
+                >
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[80%] rounded-full bg-gradient-to-br from-blue-600/50 via-violet-500/45 to-fuchsia-500/45 blur-[70px] sm:blur-[100px]" />
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[74%] h-[72%] rounded-[48px] bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.34)_0%,rgba(56,189,248,0.3)_45%,rgba(168,85,247,0.22)_72%,transparent_100%)] blur-[40px] sm:blur-[52px]" />
+                  <div className="absolute bottom-[6%] left-1/2 -translate-x-1/2 w-[68%] h-10 rounded-full bg-gradient-to-r from-sky-400/25 via-white/30 to-fuchsia-400/25 blur-2xl" />
+                </div>
 
                 {/* Corner Accents */}
                 <div className="absolute top-0 left-0 w-3 h-3 border-t border-l border-white/30" />
@@ -164,14 +171,16 @@ export default function AppComingSoon() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6 }}
-                  className="relative p-6 sm:p-8 flex justify-center items-center w-full"
+                  className="relative z-10 p-6 sm:p-8 flex justify-center items-center w-full"
                 >
                   <img
                     src="/Fitgencore_Fitness_Phone_Promo.webp"
                     alt="FITGENCORE Mobile App Interface"
+                    width="816"
+                    height="1224"
                     fetchPriority="high"
                     decoding="async"
-                    className="w-auto max-h-[500px] sm:max-h-[560px] object-contain drop-shadow-[0_25px_40px_rgba(0,0,0,0.8)] select-none pointer-events-none transition-transform duration-500 hover:scale-[1.02]"
+                    className="w-auto max-h-[340px] sm:max-h-[460px] lg:max-h-[560px] object-contain brightness-[1.06] contrast-[1.04] drop-shadow-[0_0_24px_rgba(255,255,255,0.16)] select-none pointer-events-none transition-transform duration-500 hover:scale-[1.02]"
                   />
 
                   {/* Floating feature pills for high-tech aesthetic */}

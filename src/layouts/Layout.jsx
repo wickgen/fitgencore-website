@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 
-export default function Layout({ children, hideFooter = false, bgClass = "bg-white text-black" }) {
+export default function Layout({ children, hideFooter = false, bgClass = "bg-black text-white" }) {
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -17,14 +17,14 @@ export default function Layout({ children, hideFooter = false, bgClass = "bg-whi
   }, [pathname]);
 
   return (
-    <div className={`min-h-screen min-h-dvh ${bgClass} flex flex-col antialiased custom-scrollbar w-full max-w-full overflow-x-hidden`}>
+    <div className={`min-h-screen min-h-dvh ${bgClass} flex flex-col antialiased custom-scrollbar w-full overflow-x-clip`}>
       <Navbar />
       <motion.main
         key={pathname}
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.3, ease: 'easeOut' }}
-        className="flex-grow w-full max-w-full overflow-x-hidden"
+        className="flex-grow w-full overflow-x-clip"
       >
         {children}
       </motion.main>

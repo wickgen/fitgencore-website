@@ -3,16 +3,16 @@ import SEO from "../components/SEO";
 
 export default function TermsOfService() {
   return (
-    <div className="bg-white text-black min-h-[85vh] pt-28 pb-16 md:pt-36 md:pb-24 relative">
+    <div className="bg-black text-white min-h-[85dvh] pt-24 pb-14 sm:pt-28 sm:pb-16 md:pt-36 md:pb-24 relative overflow-hidden">
       <SEO
         title="Terms of Service | FITGENCORE"
         description="Terms of service and subscription agreement for using the FITGENCORE gym management platform."
         canonical="/terms-of-service"
       />
       {/* Background radial accent */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-black/[0.01] rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-[800px] h-[300px] bg-white/[0.03] rounded-full blur-[100px] pointer-events-none" />
 
-      <div className="max-w-4xl mx-auto px-6 relative z-10">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
         <SectionHeading
           badge="LEGAL / TERMS"
           title="TERMS OF SERVICE"
@@ -21,8 +21,8 @@ export default function TermsOfService() {
           className="mb-12"
         />
 
-        <div className="font-sans text-sm text-zinc-650 leading-relaxed space-y-8 select-text">
-          <p className="text-base text-zinc-800">
+        <div className="font-sans text-sm text-zinc-300 leading-relaxed space-y-8 select-text">
+          <p className="text-base text-zinc-100">
             These Terms of Service ("Terms") govern access to and use of the websites, applications, platforms, technologies, products, and services provided under <strong>FITGENCORE</strong>, a brand of <strong>Wickgen (Private) Limited</strong> ("Wickgen," "FITGENCORE," "we," "our," or "us").
           </p>
           <p>
@@ -38,11 +38,11 @@ export default function TermsOfService() {
             If you do not agree to these Terms, you must not use the relevant FITGENCORE services.
           </p>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 1 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               1. About FITGENCORE
             </h3>
             <p className="mb-3">
@@ -66,11 +66,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 2 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               2. Eligibility and Authority
             </h3>
             <p className="mb-2">
@@ -87,11 +87,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 3 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               3. User Accounts
             </h3>
             <p className="mb-2">Users and business customers are responsible for:</p>
@@ -114,11 +114,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 4 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               4. Acceptable Use
             </h3>
             <p className="mb-2">You must use FITGENCORE lawfully and responsibly.</p>
@@ -144,11 +144,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 5 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               5. Business Customer Responsibilities
             </h3>
             <p className="mb-2">
@@ -172,11 +172,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 6 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               6. Subscriptions, Fees and Payments
             </h3>
             <p className="mb-2">
@@ -213,11 +213,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 7 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               7. Customer Data
             </h3>
             <p className="mb-2">
@@ -247,11 +247,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 8 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               8. Biometric and Access Technologies
             </h3>
             <p className="mb-2">
@@ -280,11 +280,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 9 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               9. Third-Party Services, Hardware and Integrations
             </h3>
             <p className="mb-2">FITGENCORE may integrate with or depend on third-party:</p>
@@ -315,11 +315,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 10 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               10. Fitness and Wellness Information
             </h3>
             <p className="mb-2">
@@ -342,11 +342,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 11 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               11. Intellectual Property
             </h3>
             <p className="mb-2">
@@ -374,11 +374,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 12 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               12. Service Availability
             </h3>
             <p className="mb-2">We aim to provide reliable and secure services.</p>
@@ -400,11 +400,11 @@ export default function TermsOfService() {
             <p>Where reasonably practical, we may seek to minimize disruption.</p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 13 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               13. Changes to Services
             </h3>
             <p className="mb-2">FITGENCORE is continually evolving.</p>
@@ -426,11 +426,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 14 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               14. Suspension and Termination
             </h3>
             <p className="mb-2">
@@ -460,11 +460,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 15 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               15. Disclaimer of Warranties
             </h3>
             <p className="mb-2">
@@ -487,11 +487,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 16 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               16. Limitation of Liability
             </h3>
             <p className="mb-2">
@@ -519,11 +519,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 17 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               17. Indemnification
             </h3>
             <p className="mb-2">
@@ -542,11 +542,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 18 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               18. Privacy
             </h3>
             <p className="mb-2">
@@ -563,11 +563,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 19 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               19. Changes to These Terms
             </h3>
             <p className="mb-2">We may update these Terms from time to time to reflect changes to:</p>
@@ -590,11 +590,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 20 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               20. Governing Law
             </h3>
             <p className="mb-2">
@@ -605,11 +605,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 21 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               21. Severability
             </h3>
             <p className="mb-2">
@@ -620,11 +620,11 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 22 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               22. Entire Agreement and Additional Terms
             </h3>
             <p className="mb-2">These Terms form part of the agreement governing use of FITGENCORE.</p>
@@ -644,24 +644,24 @@ export default function TermsOfService() {
             </p>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
           {/* Section 23 */}
           <div>
-            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-black mb-3">
+            <h3 className="font-display font-bold text-lg uppercase tracking-tight text-white mb-3">
               23. Contact Us
             </h3>
             <p className="mb-4">
               For questions regarding these Terms of Service, please contact:
             </p>
-            <div className="bg-zinc-50 border border-zinc-200 p-6 space-y-2">
-              <p className="font-bold text-black">Wickgen (Private) Limited</p>
-              <p className="font-bold text-black">FITGENCORE</p>
+            <div className="bg-zinc-950 border border-zinc-800 p-6 space-y-2">
+              <p className="font-bold text-white">Wickgen (Private) Limited</p>
+              <p className="font-bold text-white">FITGENCORE</p>
               <p>
                 Email:{" "}
                 <a
                   href="mailto:fitgencore@gmail.com"
-                  className="text-black font-semibold hover:underline"
+                  className="text-white font-semibold hover:underline"
                 >
                   fitgencore@gmail.com
                 </a>
@@ -669,11 +669,11 @@ export default function TermsOfService() {
             </div>
           </div>
 
-          <hr className="border-zinc-200" />
+          <hr className="border-zinc-800" />
 
-          <div className="pt-4 text-xs text-zinc-500 space-y-1">
+          <div className="pt-4 text-xs text-zinc-400 space-y-1">
             <p>© 2026 <strong>Wickgen (Private) Limited. All rights reserved.</strong></p>
-            <p className="font-semibold text-black">FITGENCORE is a brand of Wickgen (Private) Limited.</p>
+            <p className="font-semibold text-white">FITGENCORE is a brand of Wickgen (Private) Limited.</p>
           </div>
         </div>
       </div>

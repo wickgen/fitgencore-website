@@ -31,9 +31,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-black pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))] overflow-hidden w-full">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+    <footer className="bg-black border-t border-zinc-900 pt-14 sm:pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))] overflow-hidden w-full">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 sm:mb-16">
           {/* Brand Info */}
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-2">
@@ -61,7 +61,7 @@ export default function Footer() {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-8 h-8 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-white hover:border-white transition-all duration-300"
+                    className="w-10 h-10 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-white hover:border-white transition-all duration-300"
                     aria-label={item.name}
                   >
                     <Icon className="w-4 h-4" />
@@ -91,28 +91,28 @@ export default function Footer() {
           </div>
 
           {/* Contact & Hours */}
-          <div className="flex flex-col gap-6 lg:-ml-12">
+          <div className="flex flex-col gap-6">
             <div>
               <h3 className="font-display text-xs uppercase tracking-widest text-white mb-4">
                 Contact Info
               </h3>
               <ul className="flex flex-col gap-3 text-sm text-zinc-400">
                 <li className="flex items-center gap-3">
-                  <Phone className="w-4 h-4 text-zinc-550 shrink-0" />
+                  <Phone className="w-4 h-4 text-zinc-400 shrink-0" />
                   <a href="tel:+94777344299" className="hover:text-white transition-colors">+94 777 344 299</a>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Mail className="w-4 h-4 text-zinc-550 shrink-0" />
+                  <Mail className="w-4 h-4 text-zinc-400 shrink-0" />
                   <a href="mailto:fitgencore@gmail.com" className="hover:text-white transition-colors">fitgencore@gmail.com</a>
                 </li>
                 <li className="flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-zinc-550 shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-zinc-400 shrink-0 mt-0.5" />
                   <span>WICKGEN (Pvt) Ltd.<br/> No:63/A Devi Road, Kandy, Sri Lanka.</span>
                 </li>
               </ul>
             </div>
             <div>
-              <h3 className="font-display text-xs uppercase tracking-widest text-zinc-500 mb-2">
+              <h3 className="font-display text-xs uppercase tracking-widest text-zinc-400 mb-2">
                 Business Hours
               </h3>
               <p className="text-xs text-zinc-400">
@@ -122,22 +122,22 @@ export default function Footer() {
           </div>
 
           {/* Download App Area */}
-          <div className="flex flex-col gap-6 lg:col-span-1 md:col-span-2">
-            <h3 className="font-display text-[10px] uppercase tracking-[0.2em] text-white mb-2 leading-snug">
+          <div className="flex flex-col gap-4 sm:gap-6 lg:col-span-1 sm:col-span-2">
+            <h3 className="font-display text-[10px] uppercase tracking-[0.2em] text-white leading-snug">
               DOWNLOAD THE FITGENCORE APP
             </h3>
-            <div className="flex flex-row gap-2.5 items-center">
+            <div className="flex flex-row flex-wrap gap-2.5 items-center">
               {/* Apple App Store Button */}
               <Link
                 to="/app-coming-soon"
-                className="flex items-center gap-2 bg-white hover:bg-zinc-100 text-black px-2.5 py-1.5 transition-all shadow-md group border border-white rounded shrink-0"
+                className="flex items-center gap-2 bg-white hover:bg-zinc-100 text-black px-3.5 py-2 transition-all shadow-md group border border-white rounded-full shrink-0"
               >
-                <AppleLogo className="w-3.5 h-3.5 text-black transition-transform group-hover:scale-105 shrink-0" />
+                <AppleLogo className="w-4 h-4 text-black transition-transform group-hover:scale-105 shrink-0" />
                 <div className="text-left leading-tight">
-                  <div className="text-[6px] text-zinc-550 font-sans tracking-wide uppercase leading-none">
+                  <div className="text-[7px] text-zinc-600 font-sans tracking-wide uppercase leading-none">
                     Download on
                   </div>
-                  <div className="text-[9px] text-black font-display font-black uppercase tracking-wider leading-none mt-0.5">
+                  <div className="text-[10px] text-black font-display font-black uppercase tracking-wider leading-none mt-0.5">
                     App Store
                   </div>
                 </div>
@@ -146,14 +146,14 @@ export default function Footer() {
               {/* Google Play Store Button */}
               <Link
                 to="/app-coming-soon"
-                className="flex items-center gap-2 bg-white hover:bg-zinc-100 text-black px-2.5 py-1.5 transition-all shadow-md group border border-white rounded shrink-0"
+                className="flex items-center gap-2 bg-white hover:bg-zinc-100 text-black px-3.5 py-2 transition-all shadow-md group border border-white rounded-full shrink-0"
               >
-                <PlayStoreLogo className="w-3.5 h-3.5 transition-transform group-hover:scale-105 shrink-0" />
+                <PlayStoreLogo className="w-4 h-4 transition-transform group-hover:scale-105 shrink-0" />
                 <div className="text-left leading-tight">
-                  <div className="text-[6px] text-zinc-550 font-sans tracking-wide uppercase leading-none">
+                  <div className="text-[7px] text-zinc-600 font-sans tracking-wide uppercase leading-none">
                     Get it on
                   </div>
-                  <div className="text-[9px] text-black font-display font-black uppercase tracking-wider leading-none mt-0.5">
+                  <div className="text-[10px] text-black font-display font-black uppercase tracking-wider leading-none mt-0.5">
                     Google Play
                   </div>
                 </div>
@@ -179,13 +179,21 @@ export default function Footer() {
             <span className="text-xs text-zinc-500 font-sans tracking-wide select-none leading-none">
               Powered by
             </span>
-            <img
-              src="/wickgen_clean.webp"
-              alt="Wickgen"
-              className="h-2 w-auto object-contain brightness-0 invert opacity-50 hover:opacity-100 transition-opacity select-none"
-              loading="lazy"
-              decoding="async"
-            />
+            <a
+              href="https://wickgen.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Wickgen"
+              className="inline-flex items-center"
+            >
+              <img
+                src="/wickgen_clean.webp"
+                alt="Wickgen"
+                className="h-2 w-auto object-contain brightness-0 invert opacity-50 hover:opacity-100 transition-opacity select-none"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
           </div>
         </div>
       </div>
