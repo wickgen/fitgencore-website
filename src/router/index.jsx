@@ -7,7 +7,8 @@ import Home from "../pages/Home";
 // Lazy-load secondary routes so initial landing JS stays lean
 const Features = lazy(() => import("../pages/Features"));
 const About = lazy(() => import("../pages/About"));
-const Pricing = lazy(() => import("../pages/Pricing"));
+// Swap back to ../pages/Pricing when ready to publish full pricing plans
+const Pricing = lazy(() => import("../pages/PricingComingSoon"));
 const Contact = lazy(() => import("../pages/Contact"));
 const AppComingSoon = lazy(() => import("../pages/AppComingSoon"));
 const PrivacyPolicy = lazy(() => import("../pages/PrivacyPolicy"));
