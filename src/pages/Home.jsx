@@ -88,9 +88,10 @@ export default function Home() {
   return (
     <div className="bg-black text-white relative">
       <SEO
-        title="FITGENCORE"
-        description="FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences. Built to empower people, professionals, and businesses to go further."
-        keywords="FITGENCORE, next generation fitness, fitness ecosystem, gym management system, qr gym attendance, workout planner"
+        title="FITGENCORE — The Core of Next Generation Fitness"
+        ogTitle="FITGENCORE"
+        description="FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences—featuring the FITGENCORE Management System, Smart QR Access Control, and FITGENCORE Mobile App."
+        keywords="FITGENCORE, FitgenCore, Fitgen Core, FITGENCORE gym management system, FITGENCORE app, next generation fitness, QR gym access control, fitness ecosystem"
         canonical="/"
       />
       {/* HERO SECTION */}
@@ -270,9 +271,9 @@ export default function Home() {
                 {/* Wide atmospheric gradient bloom (blue -> violet -> fuchsia) */}
                 <div className="absolute top-[46%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[92%] h-[78%] rounded-full bg-gradient-to-r from-blue-600/50 via-violet-500/45 to-fuchsia-500/45 blur-[65px] sm:blur-[80px] md:blur-[120px]" />
                 {/* Focused rim backlight directly framing the dark MacBook bezel */}
-                <div className="absolute top-[44%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[82%] h-[74%] rounded-[40px] bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.35)_0%,rgba(56,189,248,0.32)_45%,rgba(168,85,247,0.22)_72%,transparent_100%)] blur-[36px] sm:blur-[44px] md:blur-[64px]" />
+                <div className="absolute top-[44%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[82%] h-[74%] rounded-[40px] bg-[radial-gradient(ellipse_at_center,rgba(56,189,248,0.28)_0%,rgba(99,102,241,0.26)_45%,rgba(168,85,247,0.22)_72%,transparent_100%)] blur-[36px] sm:blur-[44px] md:blur-[64px]" />
                 {/* Subtle studio floor light bounce beneath the aluminum base */}
-                <div className="absolute bottom-[6%] left-1/2 -translate-x-1/2 w-[78%] h-10 md:h-14 rounded-full bg-gradient-to-r from-sky-400/25 via-white/30 to-fuchsia-400/25 blur-2xl" />
+                <div className="absolute bottom-[6%] left-1/2 -translate-x-1/2 w-[78%] h-10 md:h-14 rounded-full bg-gradient-to-r from-sky-400/20 via-violet-400/20 to-fuchsia-400/20 blur-2xl" />
               </div>
 
               <img
@@ -282,7 +283,7 @@ export default function Home() {
                 height="926"
                 loading="lazy"
                 decoding="async"
-                className="relative z-10 w-full h-auto object-contain select-none pointer-events-none brightness-[1.08] contrast-[1.06] drop-shadow-[0_0_26px_rgba(255,255,255,0.18)]"
+                className="relative z-10 w-full h-auto object-contain select-none pointer-events-none brightness-[1.05] contrast-[1.04]"
               />
             </div>
 

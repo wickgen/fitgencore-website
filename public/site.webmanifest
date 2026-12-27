@@ -1,0 +1,22 @@
+{
+  "name": "FITGENCORE",
+  "short_name": "FITGENCORE",
+  "description": "FITGENCORE — The core of next generation fitness. Connected gym management system, smart QR access control, and fitness mobile app.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

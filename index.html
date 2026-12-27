@@ -2,32 +2,43 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    
-    <!-- Primary SEO Favicon Configurations -->
+
+    <!-- Primary SEO Favicon & App Manifest -->
     <link rel="icon" type="image/webp" href="/favicon.webp?v=4" />
     <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png?v=4" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=4" />
     <link rel="shortcut icon" href="/favicon.ico?v=4" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
-    
+    <link rel="manifest" href="/site.webmanifest" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#000000" />
-    
+    <meta name="application-name" content="FITGENCORE" />
+    <meta name="apple-mobile-web-app-title" content="FITGENCORE" />
+
     <!-- Preload Critical Above-The-Fold Assets -->
     <link rel="preload" as="image" href="/hero-home.webp" type="image/webp" fetchpriority="high" />
     <link rel="preload" as="image" href="/fitgencore-navbar-logo.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Core Search Engine Metadata -->
+    <title>FITGENCORE — The Core of Next Generation Fitness</title>
     <meta
       name="description"
-      content="FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences. Built to empower people, professionals, and businesses to go further."
+      content="FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences—featuring the FITGENCORE Management System, Smart QR Access Control, and FITGENCORE Mobile App."
     />
-    <meta name="keywords" content="FITGENCORE, next generation fitness, fitness ecosystem, gym management system, qr gym access, workout planning, fitness technology" />
-    <meta name="robots" content="index, follow" />
+    <meta
+      name="keywords"
+      content="FITGENCORE, FitgenCore, Fitgen Core, FITGENCORE gym management system, FITGENCORE app, next generation fitness, QR gym access control, gym management software Sri Lanka, fitness ecosystem, Wickgen"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="author" content="FITGENCORE" />
     <link rel="canonical" href="https://fitgencore.com/" />
 
     <!-- Open Graph / WhatsApp / Facebook / LinkedIn sharing metadata -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="FITGENCORE" />
     <meta property="og:url" content="https://fitgencore.com/" />
     <meta property="og:title" content="FITGENCORE" />
@@ -37,64 +48,100 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="FITGENCORE — Ready to Dominate. The Core of Next Generation Fitness." />
 
-    <!-- Twitter sharing metadata -->
+    <!-- Twitter / X sharing metadata -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@fitgencore" />
     <meta name="twitter:url" content="https://fitgencore.com/" />
     <meta name="twitter:title" content="FITGENCORE" />
     <meta name="twitter:description" content="Shaping the next generation of fitness through innovation, technology, and connected experiences." />
     <meta name="twitter:image" content="https://fitgencore.com/og-image.png?v=2" />
 
-    <!-- JSON-LD Structured Data Organization Schema (Favicon Brand Logo Sync & Social Links) -->
+    <!-- JSON-LD Knowledge Graph: Organization, Brand, WebSite, SoftwareApplication & Sitelinks -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "FITGENCORE",
-      "url": "https://fitgencore.com",
-      "logo": "https://fitgencore.com/favicon.png",
-      "sameAs": [
-        "https://www.instagram.com/fitgencore/",
-        "https://www.facebook.com/share/1DN5U6D2Yq/?mibextid=wwXIfr",
-        "https://x.com/fitgencore?s=11",
-        "https://www.tiktok.com/@fitgencore?_r=1&_t=ZS-985ChZvFwm8"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://fitgencore.com/#organization",
+          "name": "FITGENCORE",
+          "alternateName": ["FitgenCore", "FitGenCore", "Fitgen Core", "fitgencore.com"],
+          "url": "https://fitgencore.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fitgencore.com/favicon.png",
+            "width": 512,
+            "height": 512
+          },
+          "image": "https://fitgencore.com/og-image.png?v=2",
+          "description": "FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences for athletes, trainers, and gyms.",
+          "email": "fitgencore@gmail.com",
+          "telephone": "+94-777-344-299",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No: 63/A Devi Road",
+            "addressLocality": "Kandy",
+            "addressCountry": "LK"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+94-777-344-299",
+            "email": "fitgencore@gmail.com",
+            "contactType": "sales",
+            "availableLanguage": ["English"]
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Wickgen (Private) Limited",
+            "url": "https://wickgen.com"
+          },
+          "brand": {
+            "@type": "Brand",
+            "name": "FITGENCORE",
+            "logo": "https://fitgencore.com/favicon.png"
+          },
+          "sameAs": [
+            "https://www.instagram.com/fitgencore/",
+            "https://www.facebook.com/share/1DN5U6D2Yq/?mibextid=wwXIfr",
+            "https://x.com/fitgencore?s=11",
+            "https://www.tiktok.com/@fitgencore?_r=1&_t=ZS-985ChZvFwm8"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://fitgencore.com/#website",
+          "name": "FITGENCORE",
+          "alternateName": ["FitgenCore", "Fitgen Core"],
+          "url": "https://fitgencore.com",
+          "publisher": { "@id": "https://fitgencore.com/#organization" },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://fitgencore.com/#software",
+          "name": "FITGENCORE Management System",
+          "alternateName": "FITGENCORE",
+          "operatingSystem": "Web, Cloud, iOS, Android",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "Fitness & Gym Management Platform",
+          "url": "https://fitgencore.com/features",
+          "image": "https://fitgencore.com/og-image.png?v=2",
+          "description": "All-in-one gym management platform featuring membership control, smart QR access via the FITGENCORE App and FITGENCORE QR Scanner Device, automated billing, workout and diet plans, and AI analytics.",
+          "creator": { "@id": "https://fitgencore.com/#organization" }
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://fitgencore.com/#navigation",
+          "name": "FITGENCORE Primary Navigation",
+          "itemListElement": [
+            { "@type": "SiteNavigationElement", "position": 1, "name": "FITGENCORE Management System", "url": "https://fitgencore.com/features" },
+            { "@type": "SiteNavigationElement", "position": 2, "name": "FITGENCORE Mobile App", "url": "https://fitgencore.com/app-coming-soon" },
+            { "@type": "SiteNavigationElement", "position": 3, "name": "About FITGENCORE", "url": "https://fitgencore.com/about" },
+            { "@type": "SiteNavigationElement", "position": 4, "name": "Pricing", "url": "https://fitgencore.com/pricing" },
+            { "@type": "SiteNavigationElement", "position": 5, "name": "Contact Us", "url": "https://fitgencore.com/contact" }
+          ]
+        }
       ]
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data SoftwareApplication Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "FITGENCORE",
-      "operatingSystem": "Web, Cloud, iOS, Android",
-      "applicationCategory": "BusinessApplication",
-      "applicationSubCategory": "Fitness & Gym Management Platform",
-      "url": "https://fitgencore.com",
-      "image": "https://fitgencore.com/og-image.png?v=2",
-      "description": "FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences.",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "LKR",
-        "lowPrice": "4799",
-        "highPrice": "59999",
-        "offerCount": "3"
-      },
-      "creator": {
-        "@type": "Organization",
-        "name": "Wickgen (Private) Limited",
-        "url": "https://wickgen.com"
-      }
-    }
-    </script>
-
-    <!-- JSON-LD Structured Data WebSite Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "FITGENCORE",
-      "url": "https://fitgencore.com"
     }
     </script>
 
@@ -105,11 +152,25 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;650;700;800;900&display=swap"
       rel="stylesheet"
     />
-
-    <title>FITGENCORE</title>
   </head>
   <body class="bg-black text-white selection:bg-white selection:text-black">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:760px;margin:0 auto;padding:48px 24px;font-family:Inter,system-ui,sans-serif;color:#ffffff;background:#000000;">
+        <h1>FITGENCORE — Ready to Dominate</h1>
+        <p>FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences. Built by Wickgen (Private) Limited to empower athletes, trainers, and gyms.</p>
+        <nav aria-label="FITGENCORE Pages">
+          <ul>
+            <li><a href="https://fitgencore.com/features" style="color:#ffffff;">FITGENCORE Management System &amp; Smart QR Access</a></li>
+            <li><a href="https://fitgencore.com/app-coming-soon" style="color:#ffffff;">FITGENCORE Mobile App (iOS &amp; Android)</a></li>
+            <li><a href="https://fitgencore.com/about" style="color:#ffffff;">About FITGENCORE</a></li>
+            <li><a href="https://fitgencore.com/pricing" style="color:#ffffff;">Pricing</a></li>
+            <li><a href="https://fitgencore.com/contact" style="color:#ffffff;">Contact FITGENCORE</a></li>
+          </ul>
+        </nav>
+        <p>Contact: fitgencore@gmail.com | +94 777 344 299 | WICKGEN (Pvt) Ltd., Kandy, Sri Lanka.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

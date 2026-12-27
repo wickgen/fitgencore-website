@@ -224,9 +224,9 @@ export default function Features() {
               {/* Wide atmospheric gradient bloom (blue -> violet -> fuchsia) */}
               <div className="absolute top-[46%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[92%] h-[78%] rounded-full bg-gradient-to-r from-blue-600/50 via-violet-500/45 to-fuchsia-500/45 blur-[65px] sm:blur-[80px] md:blur-[120px]" />
               {/* Focused rim backlight framing the dark MacBook silhouette */}
-              <div className="absolute top-[44%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[82%] h-[74%] rounded-[40px] bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.35)_0%,rgba(56,189,248,0.32)_45%,rgba(168,85,247,0.22)_72%,transparent_100%)] blur-[36px] sm:blur-[44px] md:blur-[64px]" />
+              <div className="absolute top-[44%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[82%] h-[74%] rounded-[40px] bg-[radial-gradient(ellipse_at_center,rgba(56,189,248,0.28)_0%,rgba(99,102,241,0.26)_45%,rgba(168,85,247,0.22)_72%,transparent_100%)] blur-[36px] sm:blur-[44px] md:blur-[64px]" />
               {/* Subtle studio floor light bounce beneath the aluminum base */}
-              <div className="absolute bottom-[6%] left-1/2 -translate-x-1/2 w-[78%] h-10 md:h-14 rounded-full bg-gradient-to-r from-sky-400/25 via-white/30 to-fuchsia-400/25 blur-2xl" />
+              <div className="absolute bottom-[6%] left-1/2 -translate-x-1/2 w-[78%] h-10 md:h-14 rounded-full bg-gradient-to-r from-sky-400/20 via-violet-400/20 to-fuchsia-400/20 blur-2xl" />
             </div>
 
             <img
@@ -236,7 +236,7 @@ export default function Features() {
               height="926"
               fetchPriority="high"
               decoding="async"
-              className="relative z-10 w-full h-auto object-contain select-none pointer-events-none brightness-[1.08] contrast-[1.06] drop-shadow-[0_0_26px_rgba(255,255,255,0.18)]"
+              className="relative z-10 w-full h-auto object-contain select-none pointer-events-none brightness-[1.05] contrast-[1.04]"
             />
           </div>
 

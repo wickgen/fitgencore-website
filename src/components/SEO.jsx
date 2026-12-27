@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 
 export default function SEO({
   title,
+  ogTitle,
   description,
   keywords,
   canonical,
@@ -14,19 +15,23 @@ export default function SEO({
   useEffect(() => {
     // 1. Dynamic Title
     const formattedTitle = title
-      ? (title.toLowerCase().includes("fitgencore") ? title : `${title} | FITGENCORE`)
-      : "FITGENCORE";
+      ? title.toLowerCase().includes("fitgencore")
+        ? title
+        : `${title} | FITGENCORE`
+      : "FITGENCORE — The Core of Next Generation Fitness";
     document.title = formattedTitle;
 
-    // Helper to set or create meta tag
+    const shareTitle = ogTitle || formattedTitle;
+
+    // Helper to set or create meta tag safely
     const setMeta = (selector, attribute, value) => {
       if (!value) return;
       let el = document.querySelector(selector);
       if (!el) {
         el = document.createElement("meta");
-        const parts = selector.replace(/[[\]"]/g, "").split("=");
-        if (parts.length === 2) {
-          el.setAttribute(parts[0], parts[1]);
+        const match = selector.match(/meta\[(name|property)="([^"]+)"\]/);
+        if (match) {
+          el.setAttribute(match[1], match[2]);
         }
         document.head.appendChild(el);
       }
@@ -57,8 +62,8 @@ export default function SEO({
     }
 
     // 3. Open Graph & Twitter Titles
-    setMeta('meta[property="og:title"]', "content", formattedTitle);
-    setMeta('meta[name="twitter:title"]', "content", formattedTitle);
+    setMeta('meta[property="og:title"]', "content", shareTitle);
+    setMeta('meta[name="twitter:title"]', "content", shareTitle);
 
     // 4. Open Graph & Twitter URL / Canonical URL
     const currentUrl = canonical
@@ -88,7 +93,16 @@ export default function SEO({
     } else if (schemaScript) {
       schemaScript.remove();
     }
-  }, [title, description, keywords, canonical, ogImage, schema, location.pathname]);
+  }, [
+    title,
+    ogTitle,
+    description,
+    keywords,
+    canonical,
+    ogImage,
+    schema,
+    location.pathname,
+  ]);
 
   return null;
 }
