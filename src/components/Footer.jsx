@@ -1,0 +1,194 @@
+import { Link } from "react-router-dom";
+import { Mail, Phone, MapPin } from "lucide-react";
+import { Instagram, Facebook, Tiktok, AppleLogo, PlayStoreLogo } from "./SocialIcons";
+
+export default function Footer() {
+  const currentYear = new Date().getFullYear();
+
+  const socialLinks = [
+    {
+      name: "Instagram",
+      icon: Instagram,
+      href: "https://www.instagram.com/fitgencore/",
+    },
+    {
+      name: "Facebook",
+      icon: Facebook,
+      href: "https://www.facebook.com/share/1DN5U6D2Yq/?mibextid=wwXIfr",
+    },
+    {
+      name: "TikTok",
+      icon: Tiktok,
+      href: "https://www.tiktok.com/@fitgencore?_r=1&_t=ZS-985ChZvFwm8",
+    },
+  ];
+
+  const companyLinks = [
+    { name: "Features", path: "/features" },
+    { name: "About Us", path: "/about" },
+    { name: "Pricing", path: "/pricing" },
+    { name: "Contact Us", path: "/contact" },
+  ];
+
+  return (
+    <footer className="bg-black pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))] overflow-hidden w-full">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+          {/* Brand Info */}
+          <div className="flex flex-col gap-6">
+            <div className="flex flex-col gap-2">
+              <a href="/" className="inline-block">
+                <img
+                  src="/fitgencoree.webp"
+                  alt="FITGENCORE Logo"
+                  className="h-16 w-auto object-contain brightness-0 invert text-left"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <p className="text-sm text-zinc-400 leading-relaxed max-w-xs">
+                Built to shape the next generation of fitness by connecting 
+                people, professionals, and businesses through innovation and technology.
+              </p>
+            </div>
+            {/* Social Links */}
+            <div className="flex gap-4">
+              {socialLinks.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <a
+                    key={item.name}
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-8 h-8 rounded-full border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-white hover:border-white transition-all duration-300"
+                    aria-label={item.name}
+                  >
+                    <Icon className="w-4 h-4" />
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Company Links */}
+          <div>
+            <h3 className="font-display text-xs uppercase tracking-widest text-white mb-6">
+              Company
+            </h3>
+            <ul className="flex flex-col gap-4">
+              {companyLinks.map((link) => (
+                <li key={link.name}>
+                  <Link
+                    to={link.path}
+                    className="text-sm text-zinc-400 hover:text-white transition-colors"
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Contact & Hours */}
+          <div className="flex flex-col gap-6 lg:-ml-12">
+            <div>
+              <h3 className="font-display text-xs uppercase tracking-widest text-white mb-4">
+                Contact Info
+              </h3>
+              <ul className="flex flex-col gap-3 text-sm text-zinc-400">
+                <li className="flex items-center gap-3">
+                  <Phone className="w-4 h-4 text-zinc-550 shrink-0" />
+                  <a href="tel:+94777344299" className="hover:text-white transition-colors">+94 777 344 299</a>
+                </li>
+                <li className="flex items-center gap-3">
+                  <Mail className="w-4 h-4 text-zinc-550 shrink-0" />
+                  <a href="mailto:fitgencore@gmail.com" className="hover:text-white transition-colors">fitgencore@gmail.com</a>
+                </li>
+                <li className="flex items-start gap-3">
+                  <MapPin className="w-4 h-4 text-zinc-550 shrink-0 mt-0.5" />
+                  <span>WICKGEN (Pvt) Ltd.<br/> No:63/A Devi Road, Kandy, Sri Lanka.</span>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-display text-xs uppercase tracking-widest text-zinc-500 mb-2">
+                Business Hours
+              </h3>
+              <p className="text-xs text-zinc-400">
+                Mon - Fri: 9:00 AM - 5:00 PM IST
+              </p>
+            </div>
+          </div>
+
+          {/* Download App Area */}
+          <div className="flex flex-col gap-6 lg:col-span-1 md:col-span-2">
+            <h3 className="font-display text-[10px] uppercase tracking-[0.2em] text-white mb-2 leading-snug">
+              DOWNLOAD THE FITGENCORE APP
+            </h3>
+            <div className="flex flex-row gap-2.5 items-center">
+              {/* Apple App Store Button */}
+              <Link
+                to="/app-coming-soon"
+                className="flex items-center gap-2 bg-white hover:bg-zinc-100 text-black px-2.5 py-1.5 transition-all shadow-md group border border-white rounded shrink-0"
+              >
+                <AppleLogo className="w-3.5 h-3.5 text-black transition-transform group-hover:scale-105 shrink-0" />
+                <div className="text-left leading-tight">
+                  <div className="text-[6px] text-zinc-550 font-sans tracking-wide uppercase leading-none">
+                    Download on
+                  </div>
+                  <div className="text-[9px] text-black font-display font-black uppercase tracking-wider leading-none mt-0.5">
+                    App Store
+                  </div>
+                </div>
+              </Link>
+
+              {/* Google Play Store Button */}
+              <Link
+                to="/app-coming-soon"
+                className="flex items-center gap-2 bg-white hover:bg-zinc-100 text-black px-2.5 py-1.5 transition-all shadow-md group border border-white rounded shrink-0"
+              >
+                <PlayStoreLogo className="w-3.5 h-3.5 transition-transform group-hover:scale-105 shrink-0" />
+                <div className="text-left leading-tight">
+                  <div className="text-[6px] text-zinc-550 font-sans tracking-wide uppercase leading-none">
+                    Get it on
+                  </div>
+                  <div className="text-[9px] text-black font-display font-black uppercase tracking-wider leading-none mt-0.5">
+                    Google Play
+                  </div>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom bar */}
+        <div className="border-t border-zinc-900 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6">
+            <p>© {currentYear} FITGENCORE. All rights reserved.</p>
+            <div className="flex gap-4">
+              <Link to="/privacy-policy" className="hover:text-white transition-colors">
+                Privacy Policy
+              </Link>
+              <Link to="/terms-of-service" className="hover:text-white transition-colors">
+                Terms of Service
+              </Link>
+            </div>
+          </div>
+          <div className="flex items-center gap-1.5">
+            <span className="text-xs text-zinc-500 font-sans tracking-wide select-none leading-none">
+              Powered by
+            </span>
+            <img
+              src="/wickgen_clean.webp"
+              alt="Wickgen"
+              className="h-2 w-auto object-contain brightness-0 invert opacity-50 hover:opacity-100 transition-opacity select-none"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
