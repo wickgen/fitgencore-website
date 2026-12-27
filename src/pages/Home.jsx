@@ -287,22 +287,22 @@ export default function Home() {
             </div>
 
             {/* Action Buttons */}
-            <div className="mt-8 sm:mt-10 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 z-20 w-full">
+            <div className="mt-7 sm:mt-10 md:mt-12 flex flex-row flex-wrap items-center justify-center gap-2.5 sm:gap-4 z-20 w-full">
               <Button
                 to="/features"
                 variant="primary"
-                className="group w-full sm:w-auto px-7 sm:px-8 py-3.5 text-xs font-display font-bold uppercase tracking-wider"
+                className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-8 sm:!py-3.5 !text-[10px] sm:!text-xs font-display font-bold uppercase tracking-wider"
               >
                 EXPLORE FITGENCORE
-                <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Button>
               <Button
                 to="/contact?demo=true#contact-form"
                 variant="outline"
-                className="group w-full sm:w-auto px-7 sm:px-8 py-3.5 text-xs font-display font-bold uppercase tracking-wider"
+                className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-8 sm:!py-3.5 !text-[10px] sm:!text-xs font-display font-bold uppercase tracking-wider"
               >
                 REQUEST A DEMO
-                <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Button>
             </div>
           </div>
@@ -479,9 +479,9 @@ export default function Home() {
           />
 
           <div className="max-w-6xl mx-auto relative">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center relative z-10">
-              {/* Left Column: App Info & Download Buttons */}
-              <div className="lg:col-span-7 flex flex-col justify-center text-left">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-8 lg:gap-y-6 lg:gap-x-16 items-center relative z-10">
+              {/* App Info (Top on mobile, Top-Left on desktop) */}
+              <div className="lg:col-span-7 lg:col-start-1 lg:row-start-1 lg:self-end flex flex-col justify-center text-left">
                 <div className="inline-flex items-center bg-white/5 border border-white/15 text-white px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full text-[9px] sm:text-[10px] font-display font-bold uppercase tracking-wider w-fit mb-4 sm:mb-6 shadow-sm">
                   <span>Launching Soon</span>
                 </div>
@@ -490,45 +490,13 @@ export default function Home() {
                   The Complete Fitness Ecosystem In Your Pocket
                 </h3>
 
-                <p className="font-sans text-sm sm:text-base text-zinc-400 leading-relaxed mb-6 sm:mb-8 max-w-xl">
+                <p className="font-sans text-sm sm:text-base text-zinc-400 leading-relaxed max-w-xl">
                   From smarter workouts and progress tracking to trainers, gyms, challenges, and your fitness community, FITGENCORE brings your entire fitness journey together in one connected experience.
                 </p>
-
-                {/* Store Download Buttons */}
-                <div className="pt-2 w-full">
-                  <span className="text-[10px] font-display font-bold uppercase tracking-widest text-zinc-400 block mb-3">
-                    Available Soon On iOS & Android
-                  </span>
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    {/* Apple App Store */}
-                    <Link
-                      to="/app-coming-soon"
-                      className="inline-flex items-center gap-2 bg-white/5 hover:bg-white/15 text-white px-3.5 py-2 rounded-full border border-white/20 hover:border-white/40 transition-all duration-300 shadow-md group select-none shrink-0"
-                    >
-                      <AppleLogo className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white transition-transform duration-300 group-hover:scale-105 shrink-0" />
-                      <div className="flex flex-col text-left leading-none">
-                        <span className="text-[7px] uppercase font-bold text-zinc-400 leading-none whitespace-nowrap">Download on the</span>
-                        <span className="text-[11px] font-bold text-white leading-tight font-display tracking-wider whitespace-nowrap mt-0.5">App Store</span>
-                      </div>
-                    </Link>
-
-                    {/* Google Play Store */}
-                    <Link
-                      to="/app-coming-soon"
-                      className="inline-flex items-center gap-2 bg-white/5 hover:bg-white/15 text-white px-3.5 py-2 rounded-full border border-white/20 hover:border-white/40 transition-all duration-300 shadow-md group select-none shrink-0"
-                    >
-                      <PlayStoreLogo className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:scale-105 shrink-0" />
-                      <div className="flex flex-col text-left leading-none">
-                        <span className="text-[7px] uppercase font-bold text-zinc-400 leading-none whitespace-nowrap">GET IT ON</span>
-                        <span className="text-[11px] font-bold text-white leading-tight font-display tracking-wider whitespace-nowrap mt-0.5">Google Play</span>
-                      </div>
-                    </Link>
-                  </div>
-                </div>
               </div>
 
-              {/* Right Column: Phone Mockup */}
-              <div className="lg:col-span-5 flex justify-center items-center mt-4 lg:mt-0">
+              {/* Phone Mockup (Middle on mobile, Right spanning both rows on desktop) */}
+              <div className="lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2 flex justify-center items-center my-2 lg:my-0">
                 <div className="relative group max-w-full flex items-center justify-center">
                   {/* Apple-style multi-layered luminous gradient glow behind the phone */}
                   <div
@@ -552,6 +520,38 @@ export default function Home() {
                     decoding="async"
                     className="relative z-10 w-auto max-h-[300px] sm:max-h-[420px] lg:max-h-[520px] object-contain brightness-[1.06] contrast-[1.04] drop-shadow-[0_0_24px_rgba(255,255,255,0.16)] transform group-hover:-translate-y-2 transition-transform duration-500 select-none pointer-events-none"
                   />
+                </div>
+              </div>
+
+              {/* Store Download Buttons (Below phone mockup on mobile, Bottom-Left on desktop) */}
+              <div className="lg:col-span-7 lg:col-start-1 lg:row-start-2 lg:self-start pt-1 lg:pt-2 w-full text-center lg:text-left">
+                <span className="text-[10px] font-display font-bold uppercase tracking-widest text-zinc-400 block mb-3">
+                  Available Soon On iOS & Android
+                </span>
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+                  {/* Apple App Store */}
+                  <Link
+                    to="/app-coming-soon"
+                    className="inline-flex items-center gap-2 bg-white/5 hover:bg-white/15 text-white px-3.5 py-2 rounded-full border border-white/20 hover:border-white/40 transition-all duration-300 shadow-md group select-none shrink-0"
+                  >
+                    <AppleLogo className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white transition-transform duration-300 group-hover:scale-105 shrink-0" />
+                    <div className="flex flex-col text-left leading-none">
+                      <span className="text-[7px] uppercase font-bold text-zinc-400 leading-none whitespace-nowrap">Download on the</span>
+                      <span className="text-[11px] font-bold text-white leading-tight font-display tracking-wider whitespace-nowrap mt-0.5">App Store</span>
+                    </div>
+                  </Link>
+
+                  {/* Google Play Store */}
+                  <Link
+                    to="/app-coming-soon"
+                    className="inline-flex items-center gap-2 bg-white/5 hover:bg-white/15 text-white px-3.5 py-2 rounded-full border border-white/20 hover:border-white/40 transition-all duration-300 shadow-md group select-none shrink-0"
+                  >
+                    <PlayStoreLogo className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:scale-105 shrink-0" />
+                    <div className="flex flex-col text-left leading-none">
+                      <span className="text-[7px] uppercase font-bold text-zinc-400 leading-none whitespace-nowrap">GET IT ON</span>
+                      <span className="text-[11px] font-bold text-white leading-tight font-display tracking-wider whitespace-nowrap mt-0.5">Google Play</span>
+                    </div>
+                  </Link>
                 </div>
               </div>
             </div>

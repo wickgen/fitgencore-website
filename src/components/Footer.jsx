@@ -33,9 +33,9 @@ export default function Footer() {
   return (
     <footer className="bg-black border-t border-zinc-900 pt-14 sm:pt-20 pb-[max(2.5rem,env(safe-area-inset-bottom))] overflow-hidden w-full">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 sm:mb-16">
+        <div className="grid grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] sm:grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-10 sm:gap-10 lg:gap-12 mb-12 sm:mb-16">
           {/* Brand Info */}
-          <div className="flex flex-col gap-6">
+          <div className="col-span-2 lg:col-span-1 flex flex-col gap-6">
             <div className="flex flex-col gap-4">
               <Link
                 to="/"
@@ -78,16 +78,16 @@ export default function Footer() {
           </div>
 
           {/* Company Links */}
-          <div>
-            <h3 className="font-display text-xs uppercase tracking-widest text-white mb-6">
+          <div className="min-w-0">
+            <h3 className="font-display text-xs uppercase tracking-widest text-white mb-4 sm:mb-6">
               Company
             </h3>
-            <ul className="flex flex-col gap-4">
+            <ul className="flex flex-col gap-3 sm:gap-4">
               {companyLinks.map((link) => (
                 <li key={link.name}>
                   <Link
                     to={link.path}
-                    className="text-sm text-zinc-400 hover:text-white transition-colors"
+                    className="text-xs sm:text-sm text-zinc-400 hover:text-white transition-colors"
                   >
                     {link.name}
                   </Link>
@@ -97,22 +97,22 @@ export default function Footer() {
           </div>
 
           {/* Contact & Hours */}
-          <div className="flex flex-col gap-6">
+          <div className="min-w-0 flex flex-col gap-5 sm:gap-6">
             <div>
               <h3 className="font-display text-xs uppercase tracking-widest text-white mb-4">
                 Contact Info
               </h3>
-              <ul className="flex flex-col gap-3 text-sm text-zinc-400">
-                <li className="flex items-center gap-3">
-                  <Phone className="w-4 h-4 text-zinc-400 shrink-0" />
-                  <a href="tel:+94777344299" className="hover:text-white transition-colors">+94 777 344 299</a>
+              <ul className="flex flex-col gap-2.5 sm:gap-3 text-xs sm:text-sm text-zinc-400">
+                <li className="flex items-center gap-2 sm:gap-3">
+                  <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-zinc-400 shrink-0" />
+                  <a href="tel:+94777344299" className="hover:text-white transition-colors whitespace-nowrap">+94 777 344 299</a>
                 </li>
-                <li className="flex items-center gap-3">
-                  <Mail className="w-4 h-4 text-zinc-400 shrink-0" />
-                  <a href="mailto:fitgencore@gmail.com" className="hover:text-white transition-colors">fitgencore@gmail.com</a>
+                <li className="flex items-center gap-2 sm:gap-3 min-w-0">
+                  <Mail className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-zinc-400 shrink-0" />
+                  <a href="mailto:fitgencore@gmail.com" className="hover:text-white transition-colors break-all sm:break-normal">fitgencore@gmail.com</a>
                 </li>
-                <li className="flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-zinc-400 shrink-0 mt-0.5" />
+                <li className="flex items-start gap-2 sm:gap-3">
+                  <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-zinc-400 shrink-0 mt-0.5" />
                   <span>WICKGEN (Pvt) Ltd.<br/> No:63/A Devi Road, Kandy, Sri Lanka.</span>
                 </li>
               </ul>
@@ -128,7 +128,7 @@ export default function Footer() {
           </div>
 
           {/* Download App Area */}
-          <div className="flex flex-col gap-4 sm:gap-6 lg:col-span-1 sm:col-span-2">
+          <div className="col-span-2 lg:col-span-1 flex flex-col gap-4 sm:gap-6">
             <h3 className="font-display text-[10px] uppercase tracking-[0.2em] text-white leading-snug">
               DOWNLOAD THE FITGENCORE APP
             </h3>

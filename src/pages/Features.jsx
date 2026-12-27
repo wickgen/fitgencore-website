@@ -196,22 +196,22 @@ export default function Features() {
           </p>
 
           {/* Apple-style Curved Pill CTAs */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 w-full sm:w-auto mb-12 sm:mb-16 md:mb-20">
+          <div className="flex flex-row flex-wrap items-center justify-center gap-2.5 sm:gap-4 w-full sm:w-auto mb-10 sm:mb-16 md:mb-20">
             <Button
               to="/pricing"
               variant="primary"
-              className="group w-full sm:w-auto px-7 sm:px-8 py-3.5 !bg-white !text-black hover:!bg-zinc-200"
+              className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-8 sm:!py-3.5 !text-[10px] sm:!text-xs !bg-white !text-black hover:!bg-zinc-200"
             >
               Explore Plans
-              <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
             <Button
               to="/contact?demo=true#contact-form"
               variant="outline"
-              className="group w-full sm:w-auto px-7 sm:px-8 py-3.5"
+              className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-8 sm:!py-3.5 !text-[10px] sm:!text-xs"
             >
               Request a Demo
-              <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
           </div>
 

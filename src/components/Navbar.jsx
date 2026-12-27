@@ -482,12 +482,7 @@ export default function Navbar() {
                       : "hover:text-zinc-200"
                   }`}
                 >
-                  <span className="flex items-center gap-2">
-                    Services
-                    {isServicesActive && (
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                    )}
-                  </span>
+                  <span>Services</span>
                   <ChevronDown
                     className={`w-4 h-4 text-white transition-transform duration-200 ${
                       mobileServicesOpen ? "rotate-180" : ""
