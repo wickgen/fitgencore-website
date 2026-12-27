@@ -34,14 +34,14 @@ export default function CTASection({
           <p className="font-sans text-sm md:text-base text-zinc-300 max-w-lg mb-8 sm:mb-10 leading-relaxed">
             {subtitle}
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start items-center w-full sm:w-auto">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start items-center w-fit sm:w-auto">
             <Button
               to={secondaryBtnLink}
               variant="primary"
-              className="group w-full sm:w-auto !bg-white !text-black hover:!bg-zinc-200"
+              className="group w-fit sm:w-auto !px-4 !py-2 sm:!px-6 sm:!py-3 !text-[10px] sm:!text-xs !bg-white !text-black hover:!bg-zinc-200"
             >
               {secondaryBtnText}{" "}
-              <ArrowRight className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
           </div>
         </div>
