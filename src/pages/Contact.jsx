@@ -149,7 +149,7 @@ export default function Contact() {
     <div className="bg-black text-white relative">
       <SEO
         title="Contact Us & Get Started | FITGENCORE"
-        description="Request a live demo, get custom quotations for multi-branch gyms, or talk with our team about FITGENCORE QR access control integrations."
+        description="Contact the FITGENCORE team to schedule a live demo, request custom gym software pricing, or ask about FITGENCORE QR Scanner Device integration."
         keywords="contact FITGENCORE, gym software demo, gym management quotation, gym system support"
         canonical="/contact"
       />

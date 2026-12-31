@@ -7,7 +7,7 @@ export default function PricingComingSoon() {
     <div className="bg-black text-white relative">
       <SEO
         title="Pricing Coming Soon | FITGENCORE"
-        description="FITGENCORE gym management system pricing plans are launching soon. Contact our team for early access pricing or a personalized demo."
+        description="FITGENCORE gym management plans for studios, growing gyms, and multi-branch networks are coming soon. Contact our team for early access pricing or a demo."
         keywords="fitgencore pricing, gym management software pricing, fitness studio software plans"
         canonical="/pricing"
       />

@@ -95,7 +95,7 @@ export default function About() {
     <div className="bg-black text-white relative">
       <SEO
         title="About Us & Our Mission | FITGENCORE"
-        description="Our vision is to become the core of the next generation of fitness, redefining how people experience fitness and inspiring a future where everyone has the opportunity to become stronger, healthier, and better."
+        description="Learn about FITGENCORE by Wickgen (Private) Limited. Our mission and vision are built around shaping the next generation of fitness through smart technology."
         keywords="about FITGENCORE, Wickgen, gym software company, fitness management technology"
         canonical="/about"
       />

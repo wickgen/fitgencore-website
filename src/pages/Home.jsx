@@ -93,7 +93,7 @@ export default function Home() {
       <SEO
         title="FITGENCORE — The Core of Next Generation Fitness"
         ogTitle="FITGENCORE"
-        description="FITGENCORE is shaping the next generation of fitness through innovation, technology, and connected experiences—featuring the FITGENCORE Management System, Smart QR Access Control, and FITGENCORE Mobile App."
+        description="FITGENCORE shapes the next generation of fitness with smart gym management software, QR access control, WICKY AI insights, and the FITGENCORE Mobile App."
         keywords="FITGENCORE, FitgenCore, Fitgen Core, FITGENCORE gym management system, FITGENCORE app, next generation fitness, QR gym access control, fitness ecosystem"
         canonical="/"
       />
@@ -127,9 +127,9 @@ export default function Home() {
                 animate="visible"
                 className="font-display font-black text-[clamp(1.75rem,1rem+3.2vw,4rem)] italic uppercase tracking-tighter leading-[1.02] select-text mb-4 sm:mb-6"
               >
-                <div className="flex flex-row flex-wrap sm:flex-nowrap">
+                <span className="flex flex-row flex-wrap sm:flex-nowrap">
                   {"READY TO DOMINATE.".split(" ").map((word, wordIndex) => (
-                    <div
+                    <span
                       key={wordIndex}
                       className={`inline-block mr-[0.25em] whitespace-nowrap shrink-0 ${
                         wordIndex === 1
@@ -146,9 +146,9 @@ export default function Home() {
                           {char}
                         </m.span>
                       ))}
-                    </div>
+                    </span>
                   ))}
-                </div>
+                </span>
               </m.h1>
 
               <p className="font-sans text-sm sm:text-base text-zinc-300 leading-relaxed max-w-xl mb-6">

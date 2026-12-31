@@ -12,10 +12,9 @@ const routes = [
     title: "FITGENCORE Management System | Features & Capabilities",
     ogTitle: "FITGENCORE Management System",
     description:
-      "Explore the FITGENCORE Management System: membership control, smart QR access via the FITGENCORE App and FITGENCORE QR Scanner Device, automated billing, coaching plans, and AI analytics.",
-    noscriptHeading: "FITGENCORE Management System",
-    noscriptBody:
-      "All-in-one gym management platform unifying membership management, QR attendance tracking through the FITGENCORE App and FITGENCORE QR Scanner Device, automated billing, trainer tools, workout and diet plans, multi-branch support, and AI analytics.",
+      "Explore the FITGENCORE Management System: memberships, QR access via FITGENCORE App & QR Scanner Device, automated billing, coaching, and AI analytics.",
+    heading: "FITGENCORE Management System — Platform Capabilities",
+    body: "All-in-one gym management platform unifying membership management, QR attendance tracking through the FITGENCORE App and FITGENCORE QR Scanner Device, automated billing, trainer tools, workout and diet plans, multi-branch support, and AI analytics.",
   },
   {
     slug: "app-coming-soon",
@@ -23,10 +22,9 @@ const routes = [
     title: "FITGENCORE Mobile App | Launching Soon",
     ogTitle: "FITGENCORE Mobile App",
     description:
-      "The FITGENCORE Mobile App is launching soon on iOS and Android—bringing QR gym check-ins, workouts, progress tracking, and your fitness community together.",
-    noscriptHeading: "FITGENCORE Mobile App — Launching Soon",
-    noscriptBody:
-      "Request priority beta access to the FITGENCORE Mobile App for iOS and Android. Instant QR access passes, workout and diet plans, and live progress synced directly with FITGENCORE.",
+      "The FITGENCORE Mobile App is launching soon on iOS and Android with instant QR gym check-ins, workout and diet plans, and live fitness progress tracking.",
+    heading: "FITGENCORE Mobile App — Launching Soon",
+    body: "Request priority beta access to the FITGENCORE Mobile App for iOS and Android. Instant QR access passes, workout and diet plans, and live progress synced directly with FITGENCORE.",
   },
   {
     slug: "about",
@@ -34,10 +32,9 @@ const routes = [
     title: "About FITGENCORE | Our Mission & Vision",
     ogTitle: "About FITGENCORE",
     description:
-      "Learn about FITGENCORE, a brand of Wickgen (Private) Limited. Our vision is to become the core of the next generation of fitness through innovation and technology.",
-    noscriptHeading: "About FITGENCORE",
-    noscriptBody:
-      "FITGENCORE is a brand of Wickgen (Private) Limited dedicated to shaping the next generation of fitness for athletes, trainers, and gyms through purposeful technology.",
+      "Learn about FITGENCORE by Wickgen (Private) Limited. Our mission and vision are built around shaping the next generation of fitness through smart technology.",
+    heading: "About FITGENCORE — Our Mission & Vision",
+    body: "FITGENCORE is a brand of Wickgen (Private) Limited dedicated to shaping the next generation of fitness for athletes, trainers, and gyms through purposeful technology.",
   },
   {
     slug: "pricing",
@@ -45,10 +42,9 @@ const routes = [
     title: "Pricing | FITGENCORE",
     ogTitle: "FITGENCORE Pricing",
     description:
-      "FITGENCORE gym management system plans are launching soon. Contact our team for early access pricing or a personalized demo.",
-    noscriptHeading: "FITGENCORE Pricing — Coming Soon",
-    noscriptBody:
-      "Flexible FITGENCORE plans for boutique studios, growing gyms, and multi-branch fitness networks are coming soon. Contact our sales team for early access pricing or a live demo.",
+      "FITGENCORE gym management plans for studios, growing gyms, and multi-branch networks are coming soon. Contact our team for early access pricing or a demo.",
+    heading: "FITGENCORE Pricing Plans — Coming Soon",
+    body: "Flexible FITGENCORE plans for boutique studios, growing gyms, and multi-branch fitness networks are coming soon. Contact our sales team for early access pricing or a live demo.",
   },
   {
     slug: "contact",
@@ -56,10 +52,9 @@ const routes = [
     title: "Contact FITGENCORE | Request a Demo",
     ogTitle: "Contact FITGENCORE",
     description:
-      "Contact the FITGENCORE team to schedule a live demo, request custom gym pricing, or ask about FITGENCORE QR Scanner Device integration.",
-    noscriptHeading: "Contact FITGENCORE",
-    noscriptBody:
-      "Reach the FITGENCORE team at fitgencore@gmail.com or +94 777 344 299 (WICKGEN (Pvt) Ltd., No: 63/A Devi Road, Kandy, Sri Lanka) to schedule a live demo or request pricing.",
+      "Contact the FITGENCORE team to schedule a live demo, request custom gym software pricing, or ask about FITGENCORE QR Scanner Device integration.",
+    heading: "Contact FITGENCORE",
+    body: "Reach the FITGENCORE team at fitgencore@gmail.com or +94 777 344 299 (WICKGEN (Pvt) Ltd., No: 63/A Devi Road, Kandy, Sri Lanka) to schedule a live demo or request pricing.",
   },
   {
     slug: "privacy-policy",
@@ -67,10 +62,9 @@ const routes = [
     title: "Privacy Policy | FITGENCORE",
     ogTitle: "FITGENCORE Privacy Policy",
     description:
-      "Read FITGENCORE's Privacy Policy and learn how Wickgen (Private) Limited protects personal, member, and gym data.",
-    noscriptHeading: "FITGENCORE Privacy Policy",
-    noscriptBody:
-      "Official Privacy Policy for FITGENCORE, a brand of Wickgen (Private) Limited.",
+      "Read the FITGENCORE Privacy Policy to learn how Wickgen (Private) Limited protects personal, member, mobile app, gym, and QR access check-in information.",
+    heading: "FITGENCORE Privacy Policy",
+    body: "Official Privacy Policy for FITGENCORE, a brand of Wickgen (Private) Limited.",
   },
   {
     slug: "terms-of-service",
@@ -78,10 +72,9 @@ const routes = [
     title: "Terms of Service | FITGENCORE",
     ogTitle: "FITGENCORE Terms of Service",
     description:
-      "Read the Terms of Service governing access to and use of FITGENCORE platforms and services provided by Wickgen (Private) Limited.",
-    noscriptHeading: "FITGENCORE Terms of Service",
-    noscriptBody:
-      "Official Terms of Service for FITGENCORE, a brand of Wickgen (Private) Limited.",
+      "Read the FITGENCORE Terms of Service governing access to the FITGENCORE Management System, Mobile App, and QR Scanner Device by Wickgen (Private) Limited.",
+    heading: "FITGENCORE Terms of Service",
+    body: "Official Terms of Service for FITGENCORE, a brand of Wickgen (Private) Limited.",
   },
 ];
 
@@ -166,10 +159,10 @@ for (const route of routes) {
     `    <script type="application/ld+json">${breadcrumbSchema}</script>\n  </head>`,
   );
 
-  // Tailor <noscript> block for this specific route
+  // Tailor initial static <div id="root"> content (including real <h1>) for crawlers before React mounts
   html = html.replace(
-    /<noscript>[\s\S]*?<\/noscript>/,
-    `<noscript><main style="max-width:760px;margin:0 auto;padding:48px 24px;font-family:Inter,system-ui,sans-serif;color:#ffffff;background:#000000;"><h1>${escapeHtml(route.noscriptHeading)}</h1><p>${escapeHtml(route.noscriptBody)}</p><p><a href="${SITE_URL}/" style="color:#ffffff;">Back to FITGENCORE Home</a></p></main></noscript>`,
+    /<div id="root">[\s\S]*?<\/div>/,
+    `<div id="root"><main style="max-width:760px;margin:0 auto;padding:96px 24px 48px;font-family:Inter,system-ui,sans-serif;color:#ffffff;background:#000000;"><h1 style="font-family:Outfit,system-ui,sans-serif;font-size:2.25rem;font-weight:900;text-transform:uppercase;margin:0 0 16px;">${escapeHtml(route.heading)}</h1><p style="color:#d4d4d8;line-height:1.6;margin:0 0 24px;">${escapeHtml(route.body)}</p><p><a href="/" style="color:#ffffff;">Back to FITGENCORE Home</a></p></main></div>`,
   );
 
   writeFileSync(resolve(DIST_DIR, `${route.slug}.html`), html, "utf8");

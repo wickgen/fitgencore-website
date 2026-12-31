@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
     <div className="bg-black text-white min-h-[85dvh] pt-24 pb-16 sm:pt-28 sm:pb-20 md:pt-36 md:pb-28 relative overflow-hidden">
       <SEO
         title="Privacy Policy | FITGENCORE"
-        description="Read FITGENCORE's Privacy Policy and learn how Wickgen (Private) Limited protects personal, gym, mobile app, and QR access data."
+        description="Read the FITGENCORE Privacy Policy to learn how Wickgen (Private) Limited protects personal, member, mobile app, gym, and QR access check-in information."
         canonical="/privacy-policy"
       />
       {/* Corner luminous gradient blooms matching site design */}

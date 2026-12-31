@@ -7,7 +7,7 @@ export default function TermsOfService() {
     <div className="bg-black text-white min-h-[85dvh] pt-24 pb-16 sm:pt-28 sm:pb-20 md:pt-36 md:pb-28 relative overflow-hidden">
       <SEO
         title="Terms of Service | FITGENCORE"
-        description="Terms of Service governing access to the FITGENCORE Management System, FITGENCORE Mobile App, and FITGENCORE QR Scanner Device."
+        description="Read the FITGENCORE Terms of Service governing access to the FITGENCORE Management System, Mobile App, and QR Scanner Device by Wickgen (Private) Limited."
         canonical="/terms-of-service"
       />
       {/* Corner luminous gradient blooms matching site design */}

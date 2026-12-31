@@ -50,7 +50,7 @@ export default function AppComingSoon() {
     <div className="bg-black text-white relative">
       <SEO
         title="FITGENCORE Mobile App | Coming Soon"
-        description="The FITGENCORE member app is launching soon on iOS and Android. Seamless QR check-ins, workout tracking, and membership management on your phone."
+        description="The FITGENCORE Mobile App is launching soon on iOS and Android with instant QR gym check-ins, workout and diet plans, and live fitness progress tracking."
         canonical="/app-coming-soon"
       />
 
