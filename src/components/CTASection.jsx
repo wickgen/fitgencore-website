@@ -13,7 +13,7 @@ export default function CTASection({
       <div className="absolute inset-0 z-0 bg-black pointer-events-none select-none">
         <img
           src="/cta-bg.webp"
-          alt=""
+          alt="FITGENCORE athletes"
           width="2000"
           height="666"
           loading="lazy"

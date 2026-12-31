@@ -310,7 +310,7 @@ export default function Navbar() {
         >
           <img
             src="/fitgencore-navbar-logo.webp"
-            alt="FitgenCore Logo"
+            alt="FITGENCORE Logo"
             width="800"
             height="135"
             fetchPriority="high"
